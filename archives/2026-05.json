@@ -80,6 +80,96 @@
       ],
       "status": "unreviewed",
       "dedup_reason": "repo_version"
+    },
+    "56d27694ecdd089560f2cc9cb6bb755811c86b7dd7c2b1121d2843415da6c043": {
+      "id": "56d27694ecdd089560f2cc9cb6bb755811c86b7dd7c2b1121d2843415da6c043",
+      "entity": "bmad-code-org/BMAD-METHOD",
+      "version": "v6.7.1",
+      "item_revision_ids": [
+        "7b73a1e0737c1d18d958299139c9903492edf803a10619f4aa299922a426c4b8"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "fefd4b00da27c3ba1190ad35c14736e0c4246c26b933f0b4f941515216f92a32": {
+      "id": "fefd4b00da27c3ba1190ad35c14736e0c4246c26b933f0b4f941515216f92a32",
+      "entity": "bmad-code-org/BMAD-METHOD",
+      "version": "v6.7.0",
+      "item_revision_ids": [
+        "624701d018ff0411a37a21804549b620ee0ca9718813fb79a3f98b73b357f0ac"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "ab084650d231431e8e78c74e20fe5e44443c44bfbe3850fccdb4b0bba113c131": {
+      "id": "ab084650d231431e8e78c74e20fe5e44443c44bfbe3850fccdb4b0bba113c131",
+      "entity": "temporalio/sdk-python",
+      "version": "1.26.1",
+      "item_revision_ids": [
+        "b5291704e6732ae7d7710032f7705c56d0e8734af08960234ffaf99bab28bb07"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "9824c19818d4b629005f16c738aee4f24d4dc6327d10270c8ab32eeef91e2bb5": {
+      "id": "9824c19818d4b629005f16c738aee4f24d4dc6327d10270c8ab32eeef91e2bb5",
+      "entity": "temporalio/sdk-python",
+      "version": "1.25.1",
+      "item_revision_ids": [
+        "c81756693ba31da50390df2eb84167254475a11a3fd57658c8d15fbb3c408168"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "a680ee9dc3e5c22daed914b3a60fbdcc9840865c89e23cec3b24fdef2bdc43a6": {
+      "id": "a680ee9dc3e5c22daed914b3a60fbdcc9840865c89e23cec3b24fdef2bdc43a6",
+      "entity": "temporalio/sdk-python",
+      "version": "1.24.2",
+      "item_revision_ids": [
+        "42bdff4c4e0dcd7a09059eb347f9ea999c3be094238d80338d6a068fbb784bcf"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "a055db7e6534742cde93352795e18b4da0a80f8b192e9502653f03fa375ced06": {
+      "id": "a055db7e6534742cde93352795e18b4da0a80f8b192e9502653f03fa375ced06",
+      "entity": "temporalio/sdk-python",
+      "version": "1.27.2",
+      "item_revision_ids": [
+        "753ac2027b8c47d35c8200e762c3120370a3e8dca9eee2d3c0f49aff930abd18"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "afe5f8ea23a44e7945d41bce6f501b23cf6c1053c57b0817ac4a607d622bfe2d": {
+      "id": "afe5f8ea23a44e7945d41bce6f501b23cf6c1053c57b0817ac4a607d622bfe2d",
+      "entity": "temporalio/sdk-python",
+      "version": "1.27.1",
+      "item_revision_ids": [
+        "75bfbf7a66722a75bd170c9fbe1cca826e7e230b99c161c32bb7d47fc2b46de9"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "f0dd4248c68d95d6d7c14d7f3dd84ec5490ba1810a36277b0ab5dbfe2cada976": {
+      "id": "f0dd4248c68d95d6d7c14d7f3dd84ec5490ba1810a36277b0ab5dbfe2cada976",
+      "entity": "temporalio/sdk-python",
+      "version": "1.24.1",
+      "item_revision_ids": [
+        "5855b6db78a2bf84d860344059a30f3ccc3404e4558b46b53b9c34e02d5104d4"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "e5e373035f52df12467c204b9328db62c44c0603a5f7d1fd354cb36dff87c6b3": {
+      "id": "e5e373035f52df12467c204b9328db62c44c0603a5f7d1fd354cb36dff87c6b3",
+      "entity": "vllm-project/vllm",
+      "version": "v0.21.0",
+      "item_revision_ids": [
+        "d5018cdb4e40bda6eae7ae6ab0fddc27a2aab488f47d2151618fd0555e2c8cb6"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
     }
   },
   "revisions": {
@@ -202,6 +292,141 @@
       "access_scope": "public",
       "entity": "huggingface/trl",
       "version": "v1.4.0"
+    },
+    "7b73a1e0737c1d18d958299139c9903492edf803a10619f4aa299922a426c4b8": {
+      "id": "7b73a1e0737c1d18d958299139c9903492edf803a10619f4aa299922a426c4b8",
+      "source_id": "bmad-code-org-bmad-method",
+      "external_id": "324331372",
+      "canonical_url": "https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.7.1",
+      "title": "v6.7.1",
+      "published_at": "2026-05-18T13:59:45Z",
+      "updated_at": "2026-05-18T13:59:45Z",
+      "fetched_at": "2026-11-09T07:57:44.113345+00:00",
+      "content_hash": "1abfa54727e11c15890294d05103101628da4452f6dd4599f0783b7198381918",
+      "excerpt": "### 🐛 Fixes * **Installer no longer errors when a previously installed module's source can no longer be found** — In v6.7.0 the experimental BMad Automator module's installer code (the value used for its `_bmad/ /` folder and manifest entry) was renamed from `baut` to `automator`. Anyone who had installed it under the old `baut` code saw `quick-update` fail with `Source for module 'baut' is not available` and risked having the existing install removed. The installer now detects installed modules that can no longer be resolved from any source, leaves them in place untouched, and continues the u",
+      "access_scope": "public",
+      "entity": "bmad-code-org/BMAD-METHOD",
+      "version": "v6.7.1"
+    },
+    "624701d018ff0411a37a21804549b620ee0ca9718813fb79a3f98b73b357f0ac": {
+      "id": "624701d018ff0411a37a21804549b620ee0ca9718813fb79a3f98b73b357f0ac",
+      "source_id": "bmad-code-org-bmad-method",
+      "external_id": "323985555",
+      "canonical_url": "https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.7.0",
+      "title": "v6.7.0",
+      "published_at": "2026-05-17T23:14:22Z",
+      "updated_at": "2026-05-17T23:14:22Z",
+      "fetched_at": "2026-11-09T07:57:44.113345+00:00",
+      "content_hash": "7acef8888d66ea432e774376c4919a9d6097ce0b077b560e835983ba85a525e4",
+      "excerpt": "### ✨ Headline **PRD and Product Brief rebuilt as lean, outcome-driven facilitators called bmad-prd and bmad-brief.** Both flagship planning skills now ship three first-class intents (Create / Update / Validate), support express and guided modes, drive elicitation rather than LLM-suggested filler, and adapt output to your needs. New PRD validation pipeline replaces the adversarial reviewer with a quality-rubric synthesis pass that emits both HTML and markdown reports. New **bmad-investigate** skill brings forensic, evidence-graded case files for bug triage, incident RCA, and unfamiliar-code ex",
+      "access_scope": "public",
+      "entity": "bmad-code-org/BMAD-METHOD",
+      "version": "v6.7.0"
+    },
+    "b5291704e6732ae7d7710032f7705c56d0e8734af08960234ffaf99bab28bb07": {
+      "id": "b5291704e6732ae7d7710032f7705c56d0e8734af08960234ffaf99bab28bb07",
+      "source_id": "temporalio-sdk-python",
+      "external_id": "324431105",
+      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.26.1",
+      "title": "1.26.1",
+      "published_at": "2026-05-18T16:55:01Z",
+      "updated_at": "2026-05-18T16:55:01Z",
+      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
+      "content_hash": "ea3c8db5c06a931d12d8904f93207738d42eaa68f741c9cf0efd3bdaa299113f",
+      "excerpt": "## Fix for worker shutdown ordering There was an issue with worker shutdown when the `frontend.enableCancelWorkerPollsOnShutdown` dynamic config flag is enabled on server. The issue was causing shutdown to stall until the full 30s worker shutdown timeout was hit, as server was waiting for a message that the SDK was not sending. This fixes the SDK to send the proper message, allowing shutdown to occur normally. ## What's Changed * [backport 1.26.1] Update core to pickup shutdown fix by @yuandrew in https://github.com/temporalio/sdk-python/pull/1527 **Full Changelog**: https://github.com/tempora",
+      "access_scope": "public",
+      "entity": "temporalio/sdk-python",
+      "version": "1.26.1"
+    },
+    "c81756693ba31da50390df2eb84167254475a11a3fd57658c8d15fbb3c408168": {
+      "id": "c81756693ba31da50390df2eb84167254475a11a3fd57658c8d15fbb3c408168",
+      "source_id": "temporalio-sdk-python",
+      "external_id": "324408180",
+      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.25.1",
+      "title": "1.25.1",
+      "published_at": "2026-05-18T16:10:38Z",
+      "updated_at": "2026-05-18T16:10:38Z",
+      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
+      "content_hash": "df168d0da3122a7193b1021d49b51df0ca4f522667cb303fa779847fe0bed7c9",
+      "excerpt": "## Fix for worker shutdown ordering There was an issue with worker shutdown when the `frontend.enableCancelWorkerPollsOnShutdown` dynamic config flag is enabled on server. The issue was causing shutdown to stall until the full 30s worker shutdown timeout was hit, as server was waiting for a message that the SDK was not sending. This fixes the SDK to send the proper message, allowing shutdown to occur normally. ## What's Changed * [backport 1.25.1] Update core to pickup shutdown fix by @yuandrew in https://github.com/temporalio/sdk-python/pull/1526 **Full Changelog**: https://github.com/tempora",
+      "access_scope": "public",
+      "entity": "temporalio/sdk-python",
+      "version": "1.25.1"
+    },
+    "42bdff4c4e0dcd7a09059eb347f9ea999c3be094238d80338d6a068fbb784bcf": {
+      "id": "42bdff4c4e0dcd7a09059eb347f9ea999c3be094238d80338d6a068fbb784bcf",
+      "source_id": "temporalio-sdk-python",
+      "external_id": "323436201",
+      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.24.2",
+      "title": "1.24.2",
+      "published_at": "2026-05-15T19:17:50Z",
+      "updated_at": "2026-05-15T19:17:50Z",
+      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
+      "content_hash": "b9f4918d0bc8e194be91b7c06313a4f42a57788aac95da10ac34271f185b9194",
+      "excerpt": "## Bug Fixes - Removed upper bound constraint on types-protobuf dependency (#1525). The previous ceiling ( < 5.29.1) could cause dependency conflicts for users on newer types-protobuf versions. The constraint now matches the protobuf range (>=3.20, < 7.0.0). ## What's Changed * [backport] Remove ceiling for types-protobuf by @yuandrew in https://github.com/temporalio/sdk-python/pull/1525 **Full Changelog**: https://github.com/temporalio/sdk-python/compare/1.24.1...1.24.2",
+      "access_scope": "public",
+      "entity": "temporalio/sdk-python",
+      "version": "1.24.2"
+    },
+    "753ac2027b8c47d35c8200e762c3120370a3e8dca9eee2d3c0f49aff930abd18": {
+      "id": "753ac2027b8c47d35c8200e762c3120370a3e8dca9eee2d3c0f49aff930abd18",
+      "source_id": "temporalio-sdk-python",
+      "external_id": "322280246",
+      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.27.2",
+      "title": "1.27.2",
+      "published_at": "2026-05-14T02:19:44Z",
+      "updated_at": "2026-05-14T02:19:44Z",
+      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
+      "content_hash": "29ac2621e55cf7fe9d3c01b00804cdf921e50f20ae07cc7657735a584dc4df7a",
+      "excerpt": "## DNS Resolver Load Balancing Configuration A new load balancing feature was added in https://github.com/temporalio/sdk-rust/pull/1212 which has caused networking issues in certain networking setups. This is now disabled by default via the change listed below. ## What's Changed * Default DNS lb config to None by @THardy98 in https://github.com/temporalio/sdk-python/pull/1518",
+      "access_scope": "public",
+      "entity": "temporalio/sdk-python",
+      "version": "1.27.2"
+    },
+    "75bfbf7a66722a75bd170c9fbe1cca826e7e230b99c161c32bb7d47fc2b46de9": {
+      "id": "75bfbf7a66722a75bd170c9fbe1cca826e7e230b99c161c32bb7d47fc2b46de9",
+      "source_id": "temporalio-sdk-python",
+      "external_id": "321508497",
+      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.27.1",
+      "title": "1.27.1",
+      "published_at": "2026-05-13T16:22:47Z",
+      "updated_at": "2026-05-13T18:27:10Z",
+      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
+      "content_hash": "e4772d67a804fa22c777dc33a15acd41f9c0abc634a9c9d325d69308d0427fd5",
+      "excerpt": "## DNS Resolver Load Balancing Configuration A new load balancing feature was added in https://github.com/temporalio/sdk-rust/pull/1212 which has caused networking issues in certain networking setups. That can now be disabled via `DnsLoadBalancingConfig`. ## What's Changed * Fix flaky pause_and_assert helper by @brianstrauch in https://github.com/temporalio/sdk-python/pull/1493 * Fix flaky LangGraph timeout tests by @DABH in https://github.com/temporalio/sdk-python/pull/1495 * feat(otel): remove span creation for saa operations that do not currently propagate tracing headers. by @cconstable in",
+      "access_scope": "public",
+      "entity": "temporalio/sdk-python",
+      "version": "1.27.1"
+    },
+    "5855b6db78a2bf84d860344059a30f3ccc3404e4558b46b53b9c34e02d5104d4": {
+      "id": "5855b6db78a2bf84d860344059a30f3ccc3404e4558b46b53b9c34e02d5104d4",
+      "source_id": "temporalio-sdk-python",
+      "external_id": "322116625",
+      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.24.1",
+      "title": "1.24.1",
+      "published_at": "2026-05-13T21:48:58Z",
+      "updated_at": "2026-05-18T14:37:30Z",
+      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
+      "content_hash": "4e692239d3f69f9c0302016bd41504188d34a098f8130565fe29e569e50cf031",
+      "excerpt": "## Fix for worker shutdown ordering There was an issue with worker shutdown when the `frontend.enableCancelWorkerPollsOnShutdown` dynamic config flag is enabled on server. The issue was causing shutdown to stall until the full 30s worker shutdown timeout was hit, as server was waiting for a message that the SDK was not sending. This fixes the SDK to send the proper message, allowing shutdown to occur normally. ## What's Changed * Pick up shutdown fix cherry-pick for v1.24.0 by @yuandrew in https://github.com/temporalio/sdk-python/pull/1516 **Full Changelog**: https://github.com/temporalio/sdk-",
+      "access_scope": "public",
+      "entity": "temporalio/sdk-python",
+      "version": "1.24.1"
+    },
+    "d5018cdb4e40bda6eae7ae6ab0fddc27a2aab488f47d2151618fd0555e2c8cb6": {
+      "id": "d5018cdb4e40bda6eae7ae6ab0fddc27a2aab488f47d2151618fd0555e2c8cb6",
+      "source_id": "vllm-project-vllm",
+      "external_id": "322898436",
+      "canonical_url": "https://github.com/vllm-project/vllm/releases/tag/v0.21.0",
+      "title": "v0.21.0",
+      "published_at": "2026-05-15T08:44:26Z",
+      "updated_at": "2026-05-15T08:54:45Z",
+      "fetched_at": "2026-11-09T07:57:44.113345+00:00",
+      "content_hash": "8652d77ebd17604b420185ca769cea4cd121be8a82c455c194fdf1026bea901d",
+      "excerpt": "## Highlights This release features 367 commits from 202 contributors (49 new)! * **Transformers v4 deprecated**: This release formally deprecates `transformers` v4 support (#40389). Users should migrate to `transformers` v5. * **C++20 build requirement**: vLLM now requires a C++20-compatible compiler for compatibility with PyTorch (#40380). This is a **breaking build change**. * **KV Offload + Hybrid Memory Allocator (HMA)**: The KV offloading subsystem now integrates with the Hybrid Memory Allocator, including scheduler-side sliding window group support and full HMA enablement (#41228, #4144",
+      "access_scope": "public",
+      "entity": "vllm-project/vllm",
+      "version": "v0.21.0"
     }
   }
 }

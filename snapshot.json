@@ -917,36 +917,6 @@
       "version": "web-bundles-v1.0.0"
     },
     {
-      "id": "7b73a1e0737c1d18d958299139c9903492edf803a10619f4aa299922a426c4b8",
-      "source_id": "bmad-code-org-bmad-method",
-      "external_id": "324331372",
-      "canonical_url": "https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.7.1",
-      "title": "v6.7.1",
-      "published_at": "2026-05-18T13:59:45Z",
-      "updated_at": "2026-05-18T13:59:45Z",
-      "fetched_at": "2026-11-09T07:57:44.113345+00:00",
-      "content_hash": "1abfa54727e11c15890294d05103101628da4452f6dd4599f0783b7198381918",
-      "excerpt": "### 🐛 Fixes * **Installer no longer errors when a previously installed module's source can no longer be found** — In v6.7.0 the experimental BMad Automator module's installer code (the value used for its `_bmad/ /` folder and manifest entry) was renamed from `baut` to `automator`. Anyone who had installed it under the old `baut` code saw `quick-update` fail with `Source for module 'baut' is not available` and risked having the existing install removed. The installer now detects installed modules that can no longer be resolved from any source, leaves them in place untouched, and continues the u",
-      "access_scope": "public",
-      "entity": "bmad-code-org/BMAD-METHOD",
-      "version": "v6.7.1"
-    },
-    {
-      "id": "624701d018ff0411a37a21804549b620ee0ca9718813fb79a3f98b73b357f0ac",
-      "source_id": "bmad-code-org-bmad-method",
-      "external_id": "323985555",
-      "canonical_url": "https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.7.0",
-      "title": "v6.7.0",
-      "published_at": "2026-05-17T23:14:22Z",
-      "updated_at": "2026-05-17T23:14:22Z",
-      "fetched_at": "2026-11-09T07:57:44.113345+00:00",
-      "content_hash": "7acef8888d66ea432e774376c4919a9d6097ce0b077b560e835983ba85a525e4",
-      "excerpt": "### ✨ Headline **PRD and Product Brief rebuilt as lean, outcome-driven facilitators called bmad-prd and bmad-brief.** Both flagship planning skills now ship three first-class intents (Create / Update / Validate), support express and guided modes, drive elicitation rather than LLM-suggested filler, and adapt output to your needs. New PRD validation pipeline replaces the adversarial reviewer with a quality-rubric synthesis pass that emits both HTML and markdown reports. New **bmad-investigate** skill brings forensic, evidence-graded case files for bug triage, incident RCA, and unfamiliar-code ex",
-      "access_scope": "public",
-      "entity": "bmad-code-org/BMAD-METHOD",
-      "version": "v6.7.0"
-    },
-    {
       "id": "d68d9a93b0919beffd1f7d49672983c0584dbb8d84195a02e6c79d12947fd3b3",
       "source_id": "langchain-ai-langgraph",
       "external_id": "405804079",
@@ -1937,96 +1907,6 @@
       "version": "1.28.0"
     },
     {
-      "id": "b5291704e6732ae7d7710032f7705c56d0e8734af08960234ffaf99bab28bb07",
-      "source_id": "temporalio-sdk-python",
-      "external_id": "324431105",
-      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.26.1",
-      "title": "1.26.1",
-      "published_at": "2026-05-18T16:55:01Z",
-      "updated_at": "2026-05-18T16:55:01Z",
-      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
-      "content_hash": "ea3c8db5c06a931d12d8904f93207738d42eaa68f741c9cf0efd3bdaa299113f",
-      "excerpt": "## Fix for worker shutdown ordering There was an issue with worker shutdown when the `frontend.enableCancelWorkerPollsOnShutdown` dynamic config flag is enabled on server. The issue was causing shutdown to stall until the full 30s worker shutdown timeout was hit, as server was waiting for a message that the SDK was not sending. This fixes the SDK to send the proper message, allowing shutdown to occur normally. ## What's Changed * [backport 1.26.1] Update core to pickup shutdown fix by @yuandrew in https://github.com/temporalio/sdk-python/pull/1527 **Full Changelog**: https://github.com/tempora",
-      "access_scope": "public",
-      "entity": "temporalio/sdk-python",
-      "version": "1.26.1"
-    },
-    {
-      "id": "c81756693ba31da50390df2eb84167254475a11a3fd57658c8d15fbb3c408168",
-      "source_id": "temporalio-sdk-python",
-      "external_id": "324408180",
-      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.25.1",
-      "title": "1.25.1",
-      "published_at": "2026-05-18T16:10:38Z",
-      "updated_at": "2026-05-18T16:10:38Z",
-      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
-      "content_hash": "df168d0da3122a7193b1021d49b51df0ca4f522667cb303fa779847fe0bed7c9",
-      "excerpt": "## Fix for worker shutdown ordering There was an issue with worker shutdown when the `frontend.enableCancelWorkerPollsOnShutdown` dynamic config flag is enabled on server. The issue was causing shutdown to stall until the full 30s worker shutdown timeout was hit, as server was waiting for a message that the SDK was not sending. This fixes the SDK to send the proper message, allowing shutdown to occur normally. ## What's Changed * [backport 1.25.1] Update core to pickup shutdown fix by @yuandrew in https://github.com/temporalio/sdk-python/pull/1526 **Full Changelog**: https://github.com/tempora",
-      "access_scope": "public",
-      "entity": "temporalio/sdk-python",
-      "version": "1.25.1"
-    },
-    {
-      "id": "42bdff4c4e0dcd7a09059eb347f9ea999c3be094238d80338d6a068fbb784bcf",
-      "source_id": "temporalio-sdk-python",
-      "external_id": "323436201",
-      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.24.2",
-      "title": "1.24.2",
-      "published_at": "2026-05-15T19:17:50Z",
-      "updated_at": "2026-05-15T19:17:50Z",
-      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
-      "content_hash": "b9f4918d0bc8e194be91b7c06313a4f42a57788aac95da10ac34271f185b9194",
-      "excerpt": "## Bug Fixes - Removed upper bound constraint on types-protobuf dependency (#1525). The previous ceiling ( < 5.29.1) could cause dependency conflicts for users on newer types-protobuf versions. The constraint now matches the protobuf range (>=3.20, < 7.0.0). ## What's Changed * [backport] Remove ceiling for types-protobuf by @yuandrew in https://github.com/temporalio/sdk-python/pull/1525 **Full Changelog**: https://github.com/temporalio/sdk-python/compare/1.24.1...1.24.2",
-      "access_scope": "public",
-      "entity": "temporalio/sdk-python",
-      "version": "1.24.2"
-    },
-    {
-      "id": "753ac2027b8c47d35c8200e762c3120370a3e8dca9eee2d3c0f49aff930abd18",
-      "source_id": "temporalio-sdk-python",
-      "external_id": "322280246",
-      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.27.2",
-      "title": "1.27.2",
-      "published_at": "2026-05-14T02:19:44Z",
-      "updated_at": "2026-05-14T02:19:44Z",
-      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
-      "content_hash": "29ac2621e55cf7fe9d3c01b00804cdf921e50f20ae07cc7657735a584dc4df7a",
-      "excerpt": "## DNS Resolver Load Balancing Configuration A new load balancing feature was added in https://github.com/temporalio/sdk-rust/pull/1212 which has caused networking issues in certain networking setups. This is now disabled by default via the change listed below. ## What's Changed * Default DNS lb config to None by @THardy98 in https://github.com/temporalio/sdk-python/pull/1518",
-      "access_scope": "public",
-      "entity": "temporalio/sdk-python",
-      "version": "1.27.2"
-    },
-    {
-      "id": "75bfbf7a66722a75bd170c9fbe1cca826e7e230b99c161c32bb7d47fc2b46de9",
-      "source_id": "temporalio-sdk-python",
-      "external_id": "321508497",
-      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.27.1",
-      "title": "1.27.1",
-      "published_at": "2026-05-13T16:22:47Z",
-      "updated_at": "2026-05-13T18:27:10Z",
-      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
-      "content_hash": "e4772d67a804fa22c777dc33a15acd41f9c0abc634a9c9d325d69308d0427fd5",
-      "excerpt": "## DNS Resolver Load Balancing Configuration A new load balancing feature was added in https://github.com/temporalio/sdk-rust/pull/1212 which has caused networking issues in certain networking setups. That can now be disabled via `DnsLoadBalancingConfig`. ## What's Changed * Fix flaky pause_and_assert helper by @brianstrauch in https://github.com/temporalio/sdk-python/pull/1493 * Fix flaky LangGraph timeout tests by @DABH in https://github.com/temporalio/sdk-python/pull/1495 * feat(otel): remove span creation for saa operations that do not currently propagate tracing headers. by @cconstable in",
-      "access_scope": "public",
-      "entity": "temporalio/sdk-python",
-      "version": "1.27.1"
-    },
-    {
-      "id": "5855b6db78a2bf84d860344059a30f3ccc3404e4558b46b53b9c34e02d5104d4",
-      "source_id": "temporalio-sdk-python",
-      "external_id": "322116625",
-      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.24.1",
-      "title": "1.24.1",
-      "published_at": "2026-05-13T21:48:58Z",
-      "updated_at": "2026-05-18T14:37:30Z",
-      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
-      "content_hash": "4e692239d3f69f9c0302016bd41504188d34a098f8130565fe29e569e50cf031",
-      "excerpt": "## Fix for worker shutdown ordering There was an issue with worker shutdown when the `frontend.enableCancelWorkerPollsOnShutdown` dynamic config flag is enabled on server. The issue was causing shutdown to stall until the full 30s worker shutdown timeout was hit, as server was waiting for a message that the SDK was not sending. This fixes the SDK to send the proper message, allowing shutdown to occur normally. ## What's Changed * Pick up shutdown fix cherry-pick for v1.24.0 by @yuandrew in https://github.com/temporalio/sdk-python/pull/1516 **Full Changelog**: https://github.com/temporalio/sdk-",
-      "access_scope": "public",
-      "entity": "temporalio/sdk-python",
-      "version": "1.24.1"
-    },
-    {
       "id": "b830cf451b230129c9b45a01d9d0a495fb1b8b11672e979d4fd143c9535636c5",
       "source_id": "temporalio-sdk-python",
       "external_id": "316044465",
@@ -2655,21 +2535,6 @@
       "access_scope": "public",
       "entity": "vllm-project/vllm",
       "version": "v0.22.0"
-    },
-    {
-      "id": "d5018cdb4e40bda6eae7ae6ab0fddc27a2aab488f47d2151618fd0555e2c8cb6",
-      "source_id": "vllm-project-vllm",
-      "external_id": "322898436",
-      "canonical_url": "https://github.com/vllm-project/vllm/releases/tag/v0.21.0",
-      "title": "v0.21.0",
-      "published_at": "2026-05-15T08:44:26Z",
-      "updated_at": "2026-05-15T08:54:45Z",
-      "fetched_at": "2026-11-09T07:57:44.113345+00:00",
-      "content_hash": "8652d77ebd17604b420185ca769cea4cd121be8a82c455c194fdf1026bea901d",
-      "excerpt": "## Highlights This release features 367 commits from 202 contributors (49 new)! * **Transformers v4 deprecated**: This release formally deprecates `transformers` v4 support (#40389). Users should migrate to `transformers` v5. * **C++20 build requirement**: vLLM now requires a C++20-compatible compiler for compatibility with PyTorch (#40380). This is a **breaking build change**. * **KV Offload + Hybrid Memory Allocator (HMA)**: The KV offloading subsystem now integrates with the Hybrid Memory Allocator, including scheduler-side sliding window group support and full HMA enablement (#41228, #4144",
-      "access_scope": "public",
-      "entity": "vllm-project/vllm",
-      "version": "v0.21.0"
     },
     {
       "id": "8595fc13c32a6077f0d2bf454fd60ed536df24d04fdd7ed522366527a0102ade",
@@ -5729,26 +5594,6 @@
       "dedup_reason": "repo_version"
     },
     {
-      "id": "56d27694ecdd089560f2cc9cb6bb755811c86b7dd7c2b1121d2843415da6c043",
-      "entity": "bmad-code-org/BMAD-METHOD",
-      "version": "v6.7.1",
-      "item_revision_ids": [
-        "7b73a1e0737c1d18d958299139c9903492edf803a10619f4aa299922a426c4b8"
-      ],
-      "status": "unreviewed",
-      "dedup_reason": "repo_version"
-    },
-    {
-      "id": "fefd4b00da27c3ba1190ad35c14736e0c4246c26b933f0b4f941515216f92a32",
-      "entity": "bmad-code-org/BMAD-METHOD",
-      "version": "v6.7.0",
-      "item_revision_ids": [
-        "624701d018ff0411a37a21804549b620ee0ca9718813fb79a3f98b73b357f0ac"
-      ],
-      "status": "unreviewed",
-      "dedup_reason": "repo_version"
-    },
-    {
       "id": "5a478647ef4dbef32d88dd8d83c56a763eb59b2ac260182687ea2453b13f5a05",
       "entity": "langchain-ai/langgraph",
       "version": "cli==0.4.33",
@@ -6409,66 +6254,6 @@
       "dedup_reason": "repo_version"
     },
     {
-      "id": "ab084650d231431e8e78c74e20fe5e44443c44bfbe3850fccdb4b0bba113c131",
-      "entity": "temporalio/sdk-python",
-      "version": "1.26.1",
-      "item_revision_ids": [
-        "b5291704e6732ae7d7710032f7705c56d0e8734af08960234ffaf99bab28bb07"
-      ],
-      "status": "unreviewed",
-      "dedup_reason": "repo_version"
-    },
-    {
-      "id": "9824c19818d4b629005f16c738aee4f24d4dc6327d10270c8ab32eeef91e2bb5",
-      "entity": "temporalio/sdk-python",
-      "version": "1.25.1",
-      "item_revision_ids": [
-        "c81756693ba31da50390df2eb84167254475a11a3fd57658c8d15fbb3c408168"
-      ],
-      "status": "unreviewed",
-      "dedup_reason": "repo_version"
-    },
-    {
-      "id": "a680ee9dc3e5c22daed914b3a60fbdcc9840865c89e23cec3b24fdef2bdc43a6",
-      "entity": "temporalio/sdk-python",
-      "version": "1.24.2",
-      "item_revision_ids": [
-        "42bdff4c4e0dcd7a09059eb347f9ea999c3be094238d80338d6a068fbb784bcf"
-      ],
-      "status": "unreviewed",
-      "dedup_reason": "repo_version"
-    },
-    {
-      "id": "a055db7e6534742cde93352795e18b4da0a80f8b192e9502653f03fa375ced06",
-      "entity": "temporalio/sdk-python",
-      "version": "1.27.2",
-      "item_revision_ids": [
-        "753ac2027b8c47d35c8200e762c3120370a3e8dca9eee2d3c0f49aff930abd18"
-      ],
-      "status": "unreviewed",
-      "dedup_reason": "repo_version"
-    },
-    {
-      "id": "afe5f8ea23a44e7945d41bce6f501b23cf6c1053c57b0817ac4a607d622bfe2d",
-      "entity": "temporalio/sdk-python",
-      "version": "1.27.1",
-      "item_revision_ids": [
-        "75bfbf7a66722a75bd170c9fbe1cca826e7e230b99c161c32bb7d47fc2b46de9"
-      ],
-      "status": "unreviewed",
-      "dedup_reason": "repo_version"
-    },
-    {
-      "id": "f0dd4248c68d95d6d7c14d7f3dd84ec5490ba1810a36277b0ab5dbfe2cada976",
-      "entity": "temporalio/sdk-python",
-      "version": "1.24.1",
-      "item_revision_ids": [
-        "5855b6db78a2bf84d860344059a30f3ccc3404e4558b46b53b9c34e02d5104d4"
-      ],
-      "status": "unreviewed",
-      "dedup_reason": "repo_version"
-    },
-    {
       "id": "0c17128ced592b5b5b50592bdb4bdc62df032918159c7880d48712c764fe3f43",
       "entity": "temporalio/sdk-python",
       "version": "1.27.0",
@@ -6884,16 +6669,6 @@
       "version": "v0.22.0",
       "item_revision_ids": [
         "718a77fd71b2913b45c8c4978b9fa807a52d9c9ed97d5d8dafd9a25b8e02d2dc"
-      ],
-      "status": "unreviewed",
-      "dedup_reason": "repo_version"
-    },
-    {
-      "id": "e5e373035f52df12467c204b9328db62c44c0603a5f7d1fd354cb36dff87c6b3",
-      "entity": "vllm-project/vllm",
-      "version": "v0.21.0",
-      "item_revision_ids": [
-        "d5018cdb4e40bda6eae7ae6ab0fddc27a2aab488f47d2151618fd0555e2c8cb6"
       ],
       "status": "unreviewed",
       "dedup_reason": "repo_version"
@@ -8411,10 +8186,10 @@
   ],
   "health": {
     "obra-superpowers": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"a14b6f1ccfc01fa9a64c3996df03eea9384d0c285f49ff4e31fba8d05c014c4a\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8424,10 +8199,10 @@
       ]
     },
     "mattpocock-skills": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"57b3f4b5bba254c074b237ef8e438adbe7fded44ea0ad367ff869efeaf86eba5\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8437,10 +8212,10 @@
       ]
     },
     "github-spec-kit": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"095a175dd2a11a5e8a2d332594d70af68fcbd7446d05527dd20a7e5c6ef798a2\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8450,10 +8225,10 @@
       ]
     },
     "fission-ai-openspec": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"3ce8337c00b5324c4d597945b0c83e4e68f89798c3cd2ec2ba6f865dd2b52190\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8463,10 +8238,10 @@
       ]
     },
     "bmad-code-org-bmad-method": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"ff4b030c2fa1783659cbc487ee16eb6bc1f377a44406cbd5158c447ee6b94d3e\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8476,10 +8251,10 @@
       ]
     },
     "langchain-ai-langgraph": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"4761c02da0e3a8d831675c0a26627ca5222ad5fb250c1d3b4b861fd8df653f0b\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8490,10 +8265,10 @@
       ]
     },
     "anthropics-claude-code": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"31a690cc7d04dae390d242ec579435a3f00c7b3fcb87b49ab176a6a8163b64af\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8503,10 +8278,10 @@
       ]
     },
     "anthropics-skills": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "not_modified",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "\"992aaf92b487506974e4305db4a64326866f3ed48b2ba424cef8fbe4e28f72b0\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8516,10 +8291,10 @@
       ]
     },
     "android-nowinandroid": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "not_modified",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"b2bee37584c77ec7d235b76782643b8cfd8b55849e89f62c19c758435f2af34f\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8529,10 +8304,10 @@
       ]
     },
     "mobile-dev-inc-maestro": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"976a42bbb3b946e9e9ae7f2d7ffaedfb472d868b0853392bd7573ed509498454\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8542,10 +8317,10 @@
       ]
     },
     "spring-projects-spring-ai": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"b94b9fa4a9deb024ef6e828fc2c4370d6f50d26ca60491ecddf52dd0f5e22a20\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8555,10 +8330,10 @@
       ]
     },
     "temporalio-sdk-python": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "not_modified",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"af375a21c05c44a935840f989a6498f3b97e784e2f63e3dbc5d677c63b44d769\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8568,10 +8343,10 @@
       ]
     },
     "pgvector-pgvector": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "not_modified",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "\"992aaf92b487506974e4305db4a64326866f3ed48b2ba424cef8fbe4e28f72b0\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8581,10 +8356,10 @@
       ]
     },
     "qdrant-qdrant": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"b06360348414d801767ca05bfe12309ea3f91bdc41d0bb7835e77626026dc3f6\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8594,10 +8369,10 @@
       ]
     },
     "ollama-ollama": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"58361a561710011d12aa05f20cbd48943418286f7da5aae397b9b000b4acdaf2\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8607,10 +8382,10 @@
       ]
     },
     "vllm-project-vllm": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"684fce17c13ee84f805037cd33b2b828e4e5e352a39b93b328efea96c7cf0e53\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8620,10 +8395,10 @@
       ]
     },
     "pydantic-pydantic-ai": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "updated",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"7944dbd9ec79969a439520683560a97283e543ddab3ea565bcc290d3a3bc27e0\"",
       "last_modified": null,
       "public_metadata": true,
@@ -8633,10 +8408,10 @@
       ]
     },
     "huggingface-trl": {
-      "last_attempt": "2026-11-09T07:57:44.113345+00:00",
+      "last_attempt": "2026-11-16T07:58:24.463381+00:00",
       "last_success": "2026-11-09T07:57:44.113345+00:00",
-      "status": "not_modified",
-      "error": null,
+      "status": "failed",
+      "error": "HTTPStatusError",
       "etag": "W/\"232e1eabc584719111175077ff41db6f60e46e61de10df75143a61da7599e82e\"",
       "last_modified": null,
       "public_metadata": true,
