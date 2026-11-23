@@ -170,6 +170,86 @@
       ],
       "status": "unreviewed",
       "dedup_reason": "repo_version"
+    },
+    "9ebc6cb03867d11af4c275ac76b44cf056f57407b6e62d429443c0e634cb42fa": {
+      "id": "9ebc6cb03867d11af4c275ac76b44cf056f57407b6e62d429443c0e634cb42fa",
+      "entity": "bmad-code-org/BMAD-METHOD",
+      "version": "v6.8.0",
+      "item_revision_ids": [
+        "0bb73078633bcf2d0830c057cdd976cb48604edfb4d9067f4db89482a6faa6a0"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "9ab1996dfea5ba37d80a8a1167bc544731c3468857e3e2c9804759f8f4f4c68c": {
+      "id": "9ab1996dfea5ba37d80a8a1167bc544731c3468857e3e2c9804759f8f4f4c68c",
+      "entity": "bmad-code-org/BMAD-METHOD",
+      "version": "web-bundles-v1.0.0",
+      "item_revision_ids": [
+        "2d039c179e862fd27f5632a6a22356ea4c9dfca4e11d76c714fb5d00b8a031c0"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "322b051e661e4dddde48d91493c1647e87edc5176276472e70c54712a6ca8e57": {
+      "id": "322b051e661e4dddde48d91493c1647e87edc5176276472e70c54712a6ca8e57",
+      "entity": "mobile-dev-inc/maestro",
+      "version": "cli-2.6.0",
+      "item_revision_ids": [
+        "a66d44a10e2e27e0bc11a53bd8aae3245678957b685d7e324d68444f8f5b649b"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "a694d72b8bae66126fd0b79c43e298e133b13ab18541c4f40795fbf097cbc6c1": {
+      "id": "a694d72b8bae66126fd0b79c43e298e133b13ab18541c4f40795fbf097cbc6c1",
+      "entity": "spring-projects/spring-ai",
+      "version": "v2.0.0-M7",
+      "item_revision_ids": [
+        "1b7eb37f1c49b1c6bb11b2bf4978b07d20c6f27d55d70ffd7d5c27830787cef5"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "aba49c4374497f58ac8d95144f7a88c30646054832791e9feb32c50dbb70e490": {
+      "id": "aba49c4374497f58ac8d95144f7a88c30646054832791e9feb32c50dbb70e490",
+      "entity": "spring-projects/spring-ai",
+      "version": "v1.1.7",
+      "item_revision_ids": [
+        "7abd1ba3f4d32d2c3759509894af27b575f7a08aaa08cd527cebaa5d519e114a"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "4cff594c848a59d54676f5f574527cf2522b7f9a3daa00835b50a5acffb9e708": {
+      "id": "4cff594c848a59d54676f5f574527cf2522b7f9a3daa00835b50a5acffb9e708",
+      "entity": "spring-projects/spring-ai",
+      "version": "v1.0.8",
+      "item_revision_ids": [
+        "2fd154f78e24d9e35a738239d058df29d6653fecf29f9508a255dac823910525"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "a05fc87d1ef8b3d97ac4b183f1431f826560d24e8c5b5f969866a39706566472": {
+      "id": "a05fc87d1ef8b3d97ac4b183f1431f826560d24e8c5b5f969866a39706566472",
+      "entity": "qdrant/qdrant",
+      "version": "v1.18.1",
+      "item_revision_ids": [
+        "3ea517cb2ca3585e9df79862795febd0a20d9c2f5ef13b26005c5f6c6c1de46e"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "8a14063f1211c3e68fec2060fd8f5525db065f5ca74c1b044c48ec49a3815f5c": {
+      "id": "8a14063f1211c3e68fec2060fd8f5525db065f5ca74c1b044c48ec49a3815f5c",
+      "entity": "huggingface/trl",
+      "version": "v1.5.0",
+      "item_revision_ids": [
+        "84695b1d7ab3e5a9d7bbeb4e591f59b53adca3d5e03528eedb30b7bab2244b4d"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
     }
   },
   "revisions": {
@@ -427,6 +507,126 @@
       "access_scope": "public",
       "entity": "vllm-project/vllm",
       "version": "v0.21.0"
+    },
+    "0bb73078633bcf2d0830c057cdd976cb48604edfb4d9067f4db89482a6faa6a0": {
+      "id": "0bb73078633bcf2d0830c057cdd976cb48604edfb4d9067f4db89482a6faa6a0",
+      "source_id": "bmad-code-org-bmad-method",
+      "external_id": "329079346",
+      "canonical_url": "https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.8.0",
+      "title": "v6.8.0",
+      "published_at": "2026-05-25T21:47:43Z",
+      "updated_at": "2026-05-25T21:47:43Z",
+      "fetched_at": "2026-11-23T09:01:59.491760+00:00",
+      "content_hash": "e2b6bd13e9a02920485cdd6cc201748209a517c81222557bf2197ac77f796a48",
+      "excerpt": "### ✨ Headline **New planning shapes lead this release.** **bmad-ux** replaces the old single-spine UX skill with a two-spine contract: **DESIGN.md** (visual identity, Google Labs spec) and **EXPERIENCE.md** (behavior, flow, IA). **bmad-spec** distills any messy intent (brain dump, PRD, transcript, brief) into a tight five-field SPEC.md kernel that any downstream skill can consume. Both extend the streamlined Create/Update/Validate + Fast/Coaching template that **bmad-prd** and **bmad-product-brief** set in v6.7.0. The handoff from design into engineering is now a sealed file contract, not a t",
+      "access_scope": "public",
+      "entity": "bmad-code-org/BMAD-METHOD",
+      "version": "v6.8.0"
+    },
+    "2d039c179e862fd27f5632a6a22356ea4c9dfca4e11d76c714fb5d00b8a031c0": {
+      "id": "2d039c179e862fd27f5632a6a22356ea4c9dfca4e11d76c714fb5d00b8a031c0",
+      "source_id": "bmad-code-org-bmad-method",
+      "external_id": "328971497",
+      "canonical_url": "https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/web-bundles-v1.0.0",
+      "title": "Web Bundles v1.0.0",
+      "published_at": "2026-05-25T17:09:49Z",
+      "updated_at": "2026-05-25T17:09:49Z",
+      "fetched_at": "2026-11-23T09:01:59.491760+00:00",
+      "content_hash": "4997bfd7b15312f31b6c0bbaeba2e0be23c7559657d933bb2add8228e7a4fa8f",
+      "excerpt": "BMad web bundles for Google Gemini Gems and ChatGPT Custom GPTs. Each ZIP contains a self-contained bundle ready to install: - SKILL.md (knowledge file) - INSTRUCTIONS.md (persona + protocol) - Supporting data files (templates, validation checklists, CSVs) Install guide: https://bmadcode.com/web-bundles/",
+      "access_scope": "public",
+      "entity": "bmad-code-org/BMAD-METHOD",
+      "version": "web-bundles-v1.0.0"
+    },
+    "a66d44a10e2e27e0bc11a53bd8aae3245678957b685d7e324d68444f8f5b649b": {
+      "id": "a66d44a10e2e27e0bc11a53bd8aae3245678957b685d7e324d68444f8f5b649b",
+      "source_id": "mobile-dev-inc-maestro",
+      "external_id": "326897885",
+      "canonical_url": "https://github.com/mobile-dev-inc/Maestro/releases/tag/cli-2.6.0",
+      "title": "CLI 2.6.0",
+      "published_at": "2026-05-21T12:47:52Z",
+      "updated_at": "2026-05-21T12:48:07Z",
+      "fetched_at": "2026-11-23T09:01:59.491760+00:00",
+      "content_hash": "9c37167c3069d1b21a370c5cb19e1252cb9bb06651f183880b0a51000c6b7658",
+      "excerpt": "[See changelog in the CHANGELOG.md file][link] [link]: https://github.com/mobile-dev-inc/maestro/blob/main/CHANGELOG.md#260",
+      "access_scope": "public",
+      "entity": "mobile-dev-inc/maestro",
+      "version": "cli-2.6.0"
+    },
+    "1b7eb37f1c49b1c6bb11b2bf4978b07d20c6f27d55d70ffd7d5c27830787cef5": {
+      "id": "1b7eb37f1c49b1c6bb11b2bf4978b07d20c6f27d55d70ffd7d5c27830787cef5",
+      "source_id": "spring-projects-spring-ai",
+      "external_id": "327987497",
+      "canonical_url": "https://github.com/spring-projects/spring-ai/releases/tag/v2.0.0-M7",
+      "title": "Spring AI 2.0.0-M7",
+      "published_at": "2026-05-22T17:02:38Z",
+      "updated_at": "2026-05-22T17:02:38Z",
+      "fetched_at": "2026-11-23T09:01:59.491760+00:00",
+      "content_hash": "a2fa44b817cfdbc9f9420903f1dc02906d80e60d6c5af26dc775f92c27f98b16",
+      "excerpt": "## :star: New Features - Updated Gemini Models and Google Client Library BOM [#6112](https://github.com/spring-projects/spring-ai/pull/6112) - Sanitize Spring Boot related dependencies [#6088](https://github.com/spring-projects/spring-ai/pull/6088) - Introduce `ToolSpec` fluent API [#6085](https://github.com/spring-projects/spring-ai/pull/6085) - Remove CosmosDB related components from Spring AI [#6080](https://github.com/spring-projects/spring-ai/pull/6080) - Remove `spring-ai-spring-cloud-bindings` [#6079](https://github.com/spring-projects/spring-ai/issues/6079) - Ollama doesnt work in a gr",
+      "access_scope": "public",
+      "entity": "spring-projects/spring-ai",
+      "version": "v2.0.0-M7"
+    },
+    "7abd1ba3f4d32d2c3759509894af27b575f7a08aaa08cd527cebaa5d519e114a": {
+      "id": "7abd1ba3f4d32d2c3759509894af27b575f7a08aaa08cd527cebaa5d519e114a",
+      "source_id": "spring-projects-spring-ai",
+      "external_id": "328007174",
+      "canonical_url": "https://github.com/spring-projects/spring-ai/releases/tag/v1.1.7",
+      "title": "Spring AI 1.1.7",
+      "published_at": "2026-05-22T16:58:22Z",
+      "updated_at": "2026-05-22T16:58:22Z",
+      "fetched_at": "2026-11-23T09:01:59.491760+00:00",
+      "content_hash": "685fa3aac4e01609687b165618d28a396937650534c0b3e1ab9f0b9e8e57f9d2",
+      "excerpt": "## :star: New Features - Ollama doesnt work in a graalvm native image [#6064](https://github.com/spring-projects/spring-ai/issues/6064) ## :lady_beetle: Bug Fixes - OpenAiChatModel streaming drops chunks due to internal switchMap when using buffered concatMap [#6122](https://github.com/spring-projects/spring-ai/issues/6122) - `RedisVectorStore#doDelete` only deletes the 10 first messages [#6066](https://github.com/spring-projects/spring-ai/issues/6066)",
+      "access_scope": "public",
+      "entity": "spring-projects/spring-ai",
+      "version": "v1.1.7"
+    },
+    "2fd154f78e24d9e35a738239d058df29d6653fecf29f9508a255dac823910525": {
+      "id": "2fd154f78e24d9e35a738239d058df29d6653fecf29f9508a255dac823910525",
+      "source_id": "spring-projects-spring-ai",
+      "external_id": "328007736",
+      "canonical_url": "https://github.com/spring-projects/spring-ai/releases/tag/v1.0.8",
+      "title": "Spring AI 1.0.8",
+      "published_at": "2026-05-22T16:58:39Z",
+      "updated_at": "2026-05-22T16:58:39Z",
+      "fetched_at": "2026-11-23T09:01:59.491760+00:00",
+      "content_hash": "3ea76104d37f2fa312057903edd2cf18057c1067f380cb2b8b657f8e9dc2697b",
+      "excerpt": "## :lady_beetle: Bug Fixes - `RedisVectorStore#doDelete` only deletes the 10 first messages [#6068](https://github.com/spring-projects/spring-ai/issues/6068)",
+      "access_scope": "public",
+      "entity": "spring-projects/spring-ai",
+      "version": "v1.0.8"
+    },
+    "3ea517cb2ca3585e9df79862795febd0a20d9c2f5ef13b26005c5f6c6c1de46e": {
+      "id": "3ea517cb2ca3585e9df79862795febd0a20d9c2f5ef13b26005c5f6c6c1de46e",
+      "source_id": "qdrant-qdrant",
+      "external_id": "327842953",
+      "canonical_url": "https://github.com/qdrant/qdrant/releases/tag/v1.18.1",
+      "title": "v1.18.1",
+      "published_at": "2026-05-22T12:31:50Z",
+      "updated_at": "2026-05-22T13:14:54Z",
+      "fetched_at": "2026-11-23T09:01:59.491760+00:00",
+      "content_hash": "2b0396d19a3659fd9d6015f24f6b2214a63a77c57a6e62e71aab0990cef42d55",
+      "excerpt": "# Change log ## Improvements * https://github.com/qdrant/qdrant/pull/8988 - Refactor quantized multi-vector scorers for io_uring support * https://github.com/qdrant/qdrant/pull/9058 - Validate vector dimensions before WAL write for async upserts ## Bug Fixes * https://github.com/qdrant/qdrant/pull/8990 - Notify pending consensus ops on snapshot apply * https://github.com/qdrant/qdrant/pull/9054 - Fix indexed integer range filter with float values * https://github.com/qdrant/qdrant/pull/9055 - Fix `{match: {except: []}}` returning zero results with payload index * https://github.com/qdrant/qdra",
+      "access_scope": "public",
+      "entity": "qdrant/qdrant",
+      "version": "v1.18.1"
+    },
+    "84695b1d7ab3e5a9d7bbeb4e591f59b53adca3d5e03528eedb30b7bab2244b4d": {
+      "id": "84695b1d7ab3e5a9d7bbeb4e591f59b53adca3d5e03528eedb30b7bab2244b4d",
+      "source_id": "huggingface-trl",
+      "external_id": "328952456",
+      "canonical_url": "https://github.com/huggingface/trl/releases/tag/v1.5.0",
+      "title": "v1.5.0",
+      "published_at": "2026-05-25T15:33:19Z",
+      "updated_at": "2026-05-25T15:33:19Z",
+      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
+      "content_hash": "0798b9f7d90fb63eb4407da04814a4016f676c00eb40a2cc0e0a58f5a12385a9",
+      "excerpt": "## Features ### Even more training chat templates Three more model families gain training-compatible templates with `{% generation %}` markers (so `assistant_only_loss=True` just works): - **Phi-3.5** by @DagaBhai in https://github.com/huggingface/trl/pull/5746 - **Qwen3-VL** by @aazizyan in https://github.com/huggingface/trl/pull/5764 - **Qwen3.5 Think / NoThink** by @aazizyan in https://github.com/huggingface/trl/pull/5824 ### Final logits softcapping for async GRPO The chunked LM-head path used by `AsyncGRPOTrainer` now supports models that use `final_logit_softcapping` (notably Gemma 2). `",
+      "access_scope": "public",
+      "entity": "huggingface/trl",
+      "version": "v1.5.0"
     }
   }
 }
