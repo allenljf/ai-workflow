@@ -250,6 +250,26 @@
       ],
       "status": "unreviewed",
       "dedup_reason": "repo_version"
+    },
+    "752700bdbd4eaa62dd9ec3883cd65d4164452e9a4945039d86352aa13eab18c9": {
+      "id": "752700bdbd4eaa62dd9ec3883cd65d4164452e9a4945039d86352aa13eab18c9",
+      "entity": "spring-projects/spring-ai",
+      "version": "v2.0.0-M8",
+      "item_revision_ids": [
+        "f3ef095e607653aaaf6a6ac6700528560557f5f0d80d0e5ed7d8eae5f384839a"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "6cd68aeab332ad44363101b646a31dcbd65de879bf7ef57a5f878dded751f8f6": {
+      "id": "6cd68aeab332ad44363101b646a31dcbd65de879bf7ef57a5f878dded751f8f6",
+      "entity": "huggingface/trl",
+      "version": "v1.5.1",
+      "item_revision_ids": [
+        "774f0f84acf8ba1bff47d1e7ef43314db91dced1ea4bb8e8d617517213f40c38"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
     }
   },
   "revisions": {
@@ -627,6 +647,36 @@
       "access_scope": "public",
       "entity": "huggingface/trl",
       "version": "v1.5.0"
+    },
+    "f3ef095e607653aaaf6a6ac6700528560557f5f0d80d0e5ed7d8eae5f384839a": {
+      "id": "f3ef095e607653aaaf6a6ac6700528560557f5f0d80d0e5ed7d8eae5f384839a",
+      "source_id": "spring-projects-spring-ai",
+      "external_id": "330339676",
+      "canonical_url": "https://github.com/spring-projects/spring-ai/releases/tag/v2.0.0-M8",
+      "title": "Spring AI 2.0.0-M8",
+      "published_at": "2026-05-27T17:40:39Z",
+      "updated_at": "2026-05-27T17:40:39Z",
+      "fetched_at": "2026-11-30T09:50:59.192335+00:00",
+      "content_hash": "b35ca026ad60c831730725b8cfeb922b41807336754e82d85c23ac8c3a02626c",
+      "excerpt": "## :star: New Features - Use dash-separated convention for Spring Boot properties [#6186](https://github.com/spring-projects/spring-ai/pull/6186) - Make `ChatOptions#mutate` overrides return type specific [#6127](https://github.com/spring-projects/spring-ai/issues/6127) - Exclude `jackson-dataformat-yaml` from `json-schema-validator` [#6090](https://github.com/spring-projects/spring-ai/issues/6090) - Improve MistralAiApi Jackson mapping for message content [#5585](https://github.com/spring-projects/spring-ai/pull/5585) ## :lady_beetle: Bug Fixes - `spring-ai-starter-model-google-genai` incorre",
+      "access_scope": "public",
+      "entity": "spring-projects/spring-ai",
+      "version": "v2.0.0-M8"
+    },
+    "774f0f84acf8ba1bff47d1e7ef43314db91dced1ea4bb8e8d617517213f40c38": {
+      "id": "774f0f84acf8ba1bff47d1e7ef43314db91dced1ea4bb8e8d617517213f40c38",
+      "source_id": "huggingface-trl",
+      "external_id": "330305114",
+      "canonical_url": "https://github.com/huggingface/trl/releases/tag/v1.5.1",
+      "title": "v1.5.1",
+      "published_at": "2026-05-27T15:26:53Z",
+      "updated_at": "2026-05-27T15:26:53Z",
+      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
+      "content_hash": "9484ca814658e3a6540b64cad83e24bf2fdebfcfd92cf3f8bbcabf00b49a48c1",
+      "excerpt": "## What's Changed * 🔒 Gate trainer telemetry on an explicit class-name allowlist by @qgallouedec in https://github.com/huggingface/trl/pull/5851 **Full Changelog**: https://github.com/huggingface/trl/compare/v1.5.0...v1.5.1",
+      "access_scope": "public",
+      "entity": "huggingface/trl",
+      "version": "v1.5.1"
     }
   }
 }

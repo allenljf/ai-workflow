@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "events": {
+    "18bf74ac6b3c8838b3428e237e3aefc67f2a2244c84b4ce15ba98d40696e95d5": {
+      "id": "18bf74ac6b3c8838b3428e237e3aefc67f2a2244c84b4ce15ba98d40696e95d5",
+      "entity": "Fission-AI/OpenSpec",
+      "version": "v1.4.1",
+      "item_revision_ids": [
+        "b6135ed86bcec02638d226fa0091f1b8c73a7f862baa461a7868121c74d076d9"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "2a7db6592c163d946cc81646b4d002e9fa369daa59badc615c325407287c5d66": {
+      "id": "2a7db6592c163d946cc81646b4d002e9fa369daa59badc615c325407287c5d66",
+      "entity": "Fission-AI/OpenSpec",
+      "version": "v1.4.0",
+      "item_revision_ids": [
+        "53e22c95a55705801c71cabf8997124db4c8d4f14ee3ef27197b6be47417c07d"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "d004e630773ac19cf6eaf1617a9f88bef2e22368507e6d37454743c860b3da9f": {
+      "id": "d004e630773ac19cf6eaf1617a9f88bef2e22368507e6d37454743c860b3da9f",
+      "entity": "vllm-project/vllm",
+      "version": "v0.22.0",
+      "item_revision_ids": [
+        "718a77fd71b2913b45c8c4978b9fa807a52d9c9ed97d5d8dafd9a25b8e02d2dc"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    }
+  },
+  "revisions": {
+    "b6135ed86bcec02638d226fa0091f1b8c73a7f862baa461a7868121c74d076d9": {
+      "id": "b6135ed86bcec02638d226fa0091f1b8c73a7f862baa461a7868121c74d076d9",
+      "source_id": "fission-ai-openspec",
+      "external_id": "333609550",
+      "canonical_url": "https://github.com/Fission-AI/OpenSpec/releases/tag/v1.4.1",
+      "title": "v1.4.1 - Update Fix",
+      "published_at": "2026-06-03T09:36:12Z",
+      "updated_at": "2026-06-03T09:51:00Z",
+      "fetched_at": "2026-11-09T07:57:44.113345+00:00",
+      "content_hash": "13ab3ed8a0a61cdffc6f483ee781edb17b223e2db4dcf48c6e4fef90069807b4",
+      "excerpt": "## What's New in v1.4.1 ### Fixed - **`openspec update`** - Projects with their own `workspace.yaml` (like Dagster) now run `openspec update` normally again.",
+      "access_scope": "public",
+      "entity": "Fission-AI/OpenSpec",
+      "version": "v1.4.1"
+    },
+    "53e22c95a55705801c71cabf8997124db4c8d4f14ee3ef27197b6be47417c07d": {
+      "id": "53e22c95a55705801c71cabf8997124db4c8d4f14ee3ef27197b6be47417c07d",
+      "source_id": "fission-ai-openspec",
+      "external_id": "332781590",
+      "canonical_url": "https://github.com/Fission-AI/OpenSpec/releases/tag/v1.4.0",
+      "title": "v1.4.0 - Kimi CLI, Mistral Vibe",
+      "published_at": "2026-06-01T21:27:55Z",
+      "updated_at": "2026-06-01T21:30:32Z",
+      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
+      "content_hash": "afaa09b51c8cdaf54fccbf9dcebc68f1a44fb66ca11798e6b9d0dbe89c995c47",
+      "excerpt": "## What's New in v1.4.0 Two new agent integrations — Kimi CLI and Mistral Vibe — plus sync skills enabled by default and a round of parsing and shell fixes. ### New - **Kimi CLI support** - Initialize Kimi CLI as a skills-only tool. OpenSpec skills land in `.kimi/skills/` for use via `/skill:openspec-*`. - **Mistral Vibe support** - Initialize Mistral Vibe as a skills-only tool, with skills generated under `.vibe/skills/`. - **Sync skills by default** - New installs now generate `/opsx:sync` skills and commands out of the box in the core profile. ### Improved - **Clearer validation hints** - W",
+      "access_scope": "public",
+      "entity": "Fission-AI/OpenSpec",
+      "version": "v1.4.0"
+    },
+    "718a77fd71b2913b45c8c4978b9fa807a52d9c9ed97d5d8dafd9a25b8e02d2dc": {
+      "id": "718a77fd71b2913b45c8c4978b9fa807a52d9c9ed97d5d8dafd9a25b8e02d2dc",
+      "source_id": "vllm-project-vllm",
+      "external_id": "331396286",
+      "canonical_url": "https://github.com/vllm-project/vllm/releases/tag/v0.22.0",
+      "title": "v0.22.0",
+      "published_at": "2026-05-29T10:28:13Z",
+      "updated_at": "2026-06-02T18:14:39Z",
+      "fetched_at": "2026-11-30T09:50:59.192335+00:00",
+      "content_hash": "bc1b4f8c142bd247589067ae71e0f3a3d6ff6594283aa6cd12bd665339c74baf",
+      "excerpt": "## Highlights This release features 459 commits from 230 contributors (63 new)! * **DeepSeek V4 maturity**: DeepSeek V4 received a major hardening pass this cycle — the model was reorganized into a dedicated `vllm/models/deepseek_v4/` package (#43004, #43039, #43073, #43077, #43149), gained NVFP4 fused MoE support (#42209), full + piecewise CUDA graph (#42604), and MTP speculative decoding (#43385). A large set of fused kernels (MegaMoE, `mhc`, Q-norm, indexer, sparse MLA) and ROCm parity fixes landed alongside accuracy fixes (#42810, #43710). * **Model Runner V2 advances toward default**: MRv",
+      "access_scope": "public",
+      "entity": "vllm-project/vllm",
+      "version": "v0.22.0"
+    }
+  }
+}
