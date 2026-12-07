@@ -30,6 +30,46 @@
       ],
       "status": "unreviewed",
       "dedup_reason": "repo_version"
+    },
+    "faad11045c81157ae7ca367047dcc9af01f9a15a607e5de0e72db52a75d64af9": {
+      "id": "faad11045c81157ae7ca367047dcc9af01f9a15a607e5de0e72db52a75d64af9",
+      "entity": "spring-projects/spring-ai",
+      "version": "v2.0.0-RC2",
+      "item_revision_ids": [
+        "b64612d26ac53e42577c82dd2eb0634167bd24461a0a8c04c8fa3ff3cdf162d6"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "20bbde545fa8029cca64915b9f2ae6434e9568ef572c7ee42d39dec4de600d7b": {
+      "id": "20bbde545fa8029cca64915b9f2ae6434e9568ef572c7ee42d39dec4de600d7b",
+      "entity": "temporalio/sdk-python",
+      "version": "1.28.0",
+      "item_revision_ids": [
+        "3f272e3c46d8bac8c7e3fd9e11ae6836faf8bc7ad5551fa98c003217afd3e28c"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "8276c4178d25a90621f1c1a935de9077bf79b43459e3cb81547bca06d4b08351": {
+      "id": "8276c4178d25a90621f1c1a935de9077bf79b43459e3cb81547bca06d4b08351",
+      "entity": "qdrant/qdrant",
+      "version": "v1.18.2",
+      "item_revision_ids": [
+        "3c1f855d91b0f1cb9b6735baa4362f071f7b2f352aa52e3dd6c17e5f6f9c5798"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "1c46ccdf3b40fffcefa48936537717c95ab3efcc33e3c4d0254b84611b702bcb": {
+      "id": "1c46ccdf3b40fffcefa48936537717c95ab3efcc33e3c4d0254b84611b702bcb",
+      "entity": "vllm-project/vllm",
+      "version": "v0.22.1",
+      "item_revision_ids": [
+        "be2d68b61ec9635e0a942265f71b911f55a12fd0db6aa7f2caf42d8696e68ead"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
     }
   },
   "revisions": {
@@ -77,6 +117,66 @@
       "access_scope": "public",
       "entity": "vllm-project/vllm",
       "version": "v0.22.0"
+    },
+    "b64612d26ac53e42577c82dd2eb0634167bd24461a0a8c04c8fa3ff3cdf162d6": {
+      "id": "b64612d26ac53e42577c82dd2eb0634167bd24461a0a8c04c8fa3ff3cdf162d6",
+      "source_id": "spring-projects-spring-ai",
+      "external_id": "336857363",
+      "canonical_url": "https://github.com/spring-projects/spring-ai/releases/tag/v2.0.0-RC2",
+      "title": "2.0.0-RC2",
+      "published_at": "2026-06-09T21:14:08Z",
+      "updated_at": "2026-06-09T21:14:08Z",
+      "fetched_at": "2026-11-30T09:50:59.192335+00:00",
+      "content_hash": "d7842d55d66383136ae1b800c22de02f21f069c23883b0fef0ff2cd0e98412e4",
+      "excerpt": "## :star: New Features - Make Anthropic HTTP client configurable [#6354](https://github.com/spring-projects/spring-ai/pull/6354) - Restore compatibility with Spring Framework < 7.0.4 [#6334](https://github.com/spring-projects/spring-ai/issues/6334) - Make OpenAI HTTP Client configurable [#6294](https://github.com/spring-projects/spring-ai/pull/6294) ## :lady_beetle: Bug Fixes - Fix BedrockProxyChatModel model option handling [#6370](https://github.com/spring-projects/spring-ai/pull/6370) - Fix `spring-ai-autoconfigure-model-bedrock-ai` dependencies [#6368](https://github.com/spring-projects/sp",
+      "access_scope": "public",
+      "entity": "spring-projects/spring-ai",
+      "version": "v2.0.0-RC2"
+    },
+    "3f272e3c46d8bac8c7e3fd9e11ae6836faf8bc7ad5551fa98c003217afd3e28c": {
+      "id": "3f272e3c46d8bac8c7e3fd9e11ae6836faf8bc7ad5551fa98c003217afd3e28c",
+      "source_id": "temporalio-sdk-python",
+      "external_id": "334496087",
+      "canonical_url": "https://github.com/temporalio/sdk-python/releases/tag/1.28.0",
+      "title": "1.28.0",
+      "published_at": "2026-06-04T17:50:06Z",
+      "updated_at": "2026-06-04T23:38:45Z",
+      "fetched_at": "2026-11-30T09:50:59.192335+00:00",
+      "content_hash": "34bb6078cd192d8ac89292bc02cbdfbde8e33c97e9540739e65ad6f183df02b3",
+      "excerpt": "## Experimental Releases ### Strands Agents Plugin This release adds a new [Temporal Plugin](https://docs.temporal.io/develop/plugins-guide) for running [Strands Agents](https://strandsagents.com/) inside Temporal Workflows. Model invocations, tool calls, and MCP tool calls are routed through Temporal Activities, so your agents get durable execution, retries, and timeouts for free. ### Workflow Streams support for LangGraph The [LangGraph plugin](https://github.com/temporalio/sdk-python/tree/main/temporalio/contrib/langgraph) can now durably stream node output to external consumers. Values wri",
+      "access_scope": "public",
+      "entity": "temporalio/sdk-python",
+      "version": "1.28.0"
+    },
+    "3c1f855d91b0f1cb9b6735baa4362f071f7b2f352aa52e3dd6c17e5f6f9c5798": {
+      "id": "3c1f855d91b0f1cb9b6735baa4362f071f7b2f352aa52e3dd6c17e5f6f9c5798",
+      "source_id": "qdrant-qdrant",
+      "external_id": "333816459",
+      "canonical_url": "https://github.com/qdrant/qdrant/releases/tag/v1.18.2",
+      "title": "v1.18.2",
+      "published_at": "2026-06-04T06:50:36Z",
+      "updated_at": "2026-06-04T07:36:19Z",
+      "fetched_at": "2026-12-07T09:49:21.574457+00:00",
+      "content_hash": "e053aa2afa54e8269bf273ea44a365a3a0adf9493c2abe2911c532e27ff28851",
+      "excerpt": "# Change log ## Improvements * https://github.com/qdrant/qdrant/pull/9282 - Log slow operations during shard WAL recovery * https://github.com/qdrant/qdrant/pull/9137 - Clear cache of ID tracker after building a segment * https://github.com/qdrant/qdrant/pull/9138 - Don't rebuild payload index if changing `on_disk` flag ## Bug Fixes * https://github.com/qdrant/qdrant/pull/9285 - Fix potential infinite loop in optimizer when using multi vectors with `prevent_unoptimized` * https://github.com/qdrant/qdrant/pull/9217 - Clean up unfinished segment optimizations on cancellation, don't load them on ",
+      "access_scope": "public",
+      "entity": "qdrant/qdrant",
+      "version": "v1.18.2"
+    },
+    "be2d68b61ec9635e0a942265f71b911f55a12fd0db6aa7f2caf42d8696e68ead": {
+      "id": "be2d68b61ec9635e0a942265f71b911f55a12fd0db6aa7f2caf42d8696e68ead",
+      "source_id": "vllm-project-vllm",
+      "external_id": "334860934",
+      "canonical_url": "https://github.com/vllm-project/vllm/releases/tag/v0.22.1",
+      "title": "v0.22.1",
+      "published_at": "2026-06-05T10:10:00Z",
+      "updated_at": "2026-06-05T10:18:46Z",
+      "fetched_at": "2026-12-07T09:49:21.574457+00:00",
+      "content_hash": "c8db29005bb7a300f5e5becffaf1d1fbb5277ca18f2329e50d7ec08fab04dd70",
+      "excerpt": "## Highlights This release features 8 commits from 6 contributors (1 new)! v0.22.1 is a patch release on top of v0.22.0 with targeted bug fixes plus a couple of additions: new model support for JetBrains' Mellum v2, zentorch-accelerated quantized linear inference on AMD Zen CPUs, and fixes for multi-node Ray data-parallel serving, DeepSeek-V4 initialization, and a few model-loading regressions. ### Model Support * New model: JetBrains' **Mellum v2**, an open-weights Mixture-of-Experts code-generation model (#43992). * **DeepSeek-V4**: resolve a CUTLASS `fmin` compatibility issue that broke ini",
+      "access_scope": "public",
+      "entity": "vllm-project/vllm",
+      "version": "v0.22.1"
     }
   }
 }
