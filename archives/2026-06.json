@@ -70,6 +70,96 @@
       ],
       "status": "unreviewed",
       "dedup_reason": "repo_version"
+    },
+    "eefbdeeb681cb8d50c327d5727cd4683035be550311554a672b2d631ffd759aa": {
+      "id": "eefbdeeb681cb8d50c327d5727cd4683035be550311554a672b2d631ffd759aa",
+      "entity": "obra/superpowers",
+      "version": "v6.0.2",
+      "item_revision_ids": [
+        "37307f8ec7781e9f668e6524ca6741e553f12335d1bb39477b70462c36fa94b5"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "ab8d363661252503cb8f4d95db836881f57daed0d8a3c52749d8cf164e3e86cc": {
+      "id": "ab8d363661252503cb8f4d95db836881f57daed0d8a3c52749d8cf164e3e86cc",
+      "entity": "obra/superpowers",
+      "version": "v6.0.0",
+      "item_revision_ids": [
+        "50c2f2435040da4aaae8d34dc30d8f3fbe5f422db4df7630d9256134b8ae4c5b"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "3f84680fe1e3b550be6a95b8bc41296480306458cb137e73b0f51f20693c5c7c": {
+      "id": "3f84680fe1e3b550be6a95b8bc41296480306458cb137e73b0f51f20693c5c7c",
+      "entity": "mattpocock/skills",
+      "version": "v1.0.0",
+      "item_revision_ids": [
+        "6d9674253192a954d995b86c976fe5371e19197e8bd392d0a750642f8e6d9239"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "b001bcb584484942662dd1b415eb0bdc6a065495a8f6072d967f08c35b4ab284": {
+      "id": "b001bcb584484942662dd1b415eb0bdc6a065495a8f6072d967f08c35b4ab284",
+      "entity": "mattpocock/skills",
+      "version": "mattpocock-skills@1.0.0",
+      "item_revision_ids": [
+        "16046caac9774e462ede31e781de9cf7bcbf8014b00ff6fc9224926b6c1e62f8"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "75ff746c85f5f9f1b1ddb6b3c028ea8ce93211e1fb6309dfb1cadc9b3f7153f2": {
+      "id": "75ff746c85f5f9f1b1ddb6b3c028ea8ce93211e1fb6309dfb1cadc9b3f7153f2",
+      "entity": "mobile-dev-inc/maestro",
+      "version": "cli-2.6.1",
+      "item_revision_ids": [
+        "90da9f1262db0d0ce6c131f059d12eb59ca7cfa83f6c72fc7faf1b5fd7a35e7f"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "f997845e9d447622e4d2f5103091f7f64f32b4a00d1a6a675062ae3b3b43857e": {
+      "id": "f997845e9d447622e4d2f5103091f7f64f32b4a00d1a6a675062ae3b3b43857e",
+      "entity": "spring-projects/spring-ai",
+      "version": "v1.1.8",
+      "item_revision_ids": [
+        "6110e96a0340bd24abec8bdfebb6b1a1e71c2e8b5c4a68f32f88bad6235dcc3b"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "430e5d4b691d78c31d89f290bfac5f576741538fcb30cb4dab68e606a5b13e42": {
+      "id": "430e5d4b691d78c31d89f290bfac5f576741538fcb30cb4dab68e606a5b13e42",
+      "entity": "spring-projects/spring-ai",
+      "version": "v1.0.9",
+      "item_revision_ids": [
+        "1114fcd70ca20d83d30303d18b3affdbb3279797ea7ad9a6a0eee4a11a4d684a"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "e27a2fe5d39205c090ad9ca70c4aa7e2c3340394161d50d2a724bce9c9801f6b": {
+      "id": "e27a2fe5d39205c090ad9ca70c4aa7e2c3340394161d50d2a724bce9c9801f6b",
+      "entity": "vllm-project/vllm",
+      "version": "v0.23.0",
+      "item_revision_ids": [
+        "de4ef9f4c6dfa1aeb614eb5b6d6da05d80ff93d75e9432b4c62107ee65b6877a"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "51dd650e52c38141b6b1e0e98d68d44e5c9717c77f3c7224b7cbdccb651c70ec": {
+      "id": "51dd650e52c38141b6b1e0e98d68d44e5c9717c77f3c7224b7cbdccb651c70ec",
+      "entity": "huggingface/trl",
+      "version": "v1.6.0",
+      "item_revision_ids": [
+        "2649586afc97c30529329ece6b20feb547db374bde014542e7c13998b9b3957f"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
     }
   },
   "revisions": {
@@ -177,6 +267,141 @@
       "access_scope": "public",
       "entity": "vllm-project/vllm",
       "version": "v0.22.1"
+    },
+    "37307f8ec7781e9f668e6524ca6741e553f12335d1bb39477b70462c36fa94b5": {
+      "id": "37307f8ec7781e9f668e6524ca6741e553f12335d1bb39477b70462c36fa94b5",
+      "source_id": "obra-superpowers",
+      "external_id": "340545100",
+      "canonical_url": "https://github.com/obra/superpowers/releases/tag/v6.0.2",
+      "title": "v6.0.2",
+      "published_at": "2026-06-17T05:43:37Z",
+      "updated_at": "2026-06-17T05:43:37Z",
+      "fetched_at": "2026-12-14T15:38:08.430148+00:00",
+      "content_hash": "2a4ac2af45a9eedf82b279393648c02c7cf212cb1748c0533e32b4f0e9750953",
+      "excerpt": "### Install Fixes - **We no longer ship the `evals` submodule.** It broke plugin installs for some users, so the eval harness now lives in its own repo, separate from the published plugin. (#1778, #1774)",
+      "access_scope": "public",
+      "entity": "obra/superpowers",
+      "version": "v6.0.2"
+    },
+    "50c2f2435040da4aaae8d34dc30d8f3fbe5f422db4df7630d9256134b8ae4c5b": {
+      "id": "50c2f2435040da4aaae8d34dc30d8f3fbe5f422db4df7630d9256134b8ae4c5b",
+      "source_id": "obra-superpowers",
+      "external_id": "340316134",
+      "canonical_url": "https://github.com/obra/superpowers/releases/tag/v6.0.0",
+      "title": "v6.0.0",
+      "published_at": "2026-06-16T17:47:24Z",
+      "updated_at": "2026-06-16T17:47:24Z",
+      "fetched_at": "2026-12-14T15:38:08.430148+00:00",
+      "content_hash": "92bfe16bf376b8b74604c4f34dbe060773a1d94d7d4f19605f54eb7842f8dd1a",
+      "excerpt": "## v6.0.0 (2026-06-16) Superpowers 6.0 is a big release. The headline is a rewrite of how `subagent-driven-development` reviews each task — cheaper, stricter, and harder to game. While these numbers won't hold on every harness and for every workload, in our evals, Claude Code and Codex produce similar high-quality results roughly twice as fast and while spending almost 50% fewer tokens. It also adds three new harnesses (Kimi Code, Pi, and Antigravity), gives the brainstorming visual companion a better security model, and rewrites a number of skills' tool calls to be significantly more vendor-n",
+      "access_scope": "public",
+      "entity": "obra/superpowers",
+      "version": "v6.0.0"
+    },
+    "6d9674253192a954d995b86c976fe5371e19197e8bd392d0a750642f8e6d9239": {
+      "id": "6d9674253192a954d995b86c976fe5371e19197e8bd392d0a750642f8e6d9239",
+      "source_id": "mattpocock-skills",
+      "external_id": "340850933",
+      "canonical_url": "https://github.com/mattpocock/skills/releases/tag/v1.0.0",
+      "title": "v1.0.0",
+      "published_at": "2026-06-17T14:46:57Z",
+      "updated_at": "2026-06-17T14:46:57Z",
+      "fetched_at": "2026-12-14T15:38:08.430148+00:00",
+      "content_hash": "a7bc851898227f0b2dc011fd0c709bb752e5b0f65af622118efd54bb6bc9d012",
+      "excerpt": "### Major Changes - [`47bde84`](https://github.com/mattpocock/skills/commit/47bde84da032afb2e5058f997f3bbca47d321dbd) Thanks [@mattpocock](https://github.com/mattpocock)! - Add the **`ask-matt`** skill — a user-invoked router that points you at the right skill or flow for your situation. **Breaking:** `ask-matt` routes over the other user-invoked skills in this repo, so it expects them to be installed. - [`47bde84`](https://github.com/mattpocock/skills/commit/47bde84da032afb2e5058f997f3bbca47d321dbd) Thanks [@mattpocock](https://github.com/mattpocock)! - Add the shared design skills and rewire",
+      "access_scope": "public",
+      "entity": "mattpocock/skills",
+      "version": "v1.0.0"
+    },
+    "16046caac9774e462ede31e781de9cf7bcbf8014b00ff6fc9224926b6c1e62f8": {
+      "id": "16046caac9774e462ede31e781de9cf7bcbf8014b00ff6fc9224926b6c1e62f8",
+      "source_id": "mattpocock-skills",
+      "external_id": "340850294",
+      "canonical_url": "https://github.com/mattpocock/skills/releases/tag/mattpocock-skills%401.0.0",
+      "title": "mattpocock-skills@1.0.0",
+      "published_at": "2026-06-17T14:45:43Z",
+      "updated_at": "2026-06-17T14:46:06Z",
+      "fetched_at": "2026-12-14T15:38:08.430148+00:00",
+      "content_hash": "eb0f654cfc6d3e2efecd4f97566930870909444be8aa8a426a39ea52334967be",
+      "excerpt": "### Major Changes - [`47bde84`](https://github.com/mattpocock/skills/commit/47bde84da032afb2e5058f997f3bbca47d321dbd) Thanks [@mattpocock](https://github.com/mattpocock)! - Add the **`ask-matt`** skill — a user-invoked router that points you at the right skill or flow for your situation. **Breaking:** `ask-matt` routes over the other user-invoked skills in this repo, so it expects them to be installed. - [`47bde84`](https://github.com/mattpocock/skills/commit/47bde84da032afb2e5058f997f3bbca47d321dbd) Thanks [@mattpocock](https://github.com/mattpocock)! - Add the shared design skills and rewire",
+      "access_scope": "public",
+      "entity": "mattpocock/skills",
+      "version": "mattpocock-skills@1.0.0"
+    },
+    "90da9f1262db0d0ce6c131f059d12eb59ca7cfa83f6c72fc7faf1b5fd7a35e7f": {
+      "id": "90da9f1262db0d0ce6c131f059d12eb59ca7cfa83f6c72fc7faf1b5fd7a35e7f",
+      "source_id": "mobile-dev-inc-maestro",
+      "external_id": "338542995",
+      "canonical_url": "https://github.com/mobile-dev-inc/Maestro/releases/tag/cli-2.6.1",
+      "title": "CLI 2.6.1",
+      "published_at": "2026-06-12T11:49:32Z",
+      "updated_at": "2026-06-12T11:49:46Z",
+      "fetched_at": "2026-12-14T15:38:08.430148+00:00",
+      "content_hash": "252c675f07b537fa2330719853c4e7f7f962bcc13ba6fc0eab8c15b2f2797f75",
+      "excerpt": "[See changelog in the CHANGELOG.md file][link] [link]: https://github.com/mobile-dev-inc/maestro/blob/main/CHANGELOG.md#261",
+      "access_scope": "public",
+      "entity": "mobile-dev-inc/maestro",
+      "version": "cli-2.6.1"
+    },
+    "6110e96a0340bd24abec8bdfebb6b1a1e71c2e8b5c4a68f32f88bad6235dcc3b": {
+      "id": "6110e96a0340bd24abec8bdfebb6b1a1e71c2e8b5c4a68f32f88bad6235dcc3b",
+      "source_id": "spring-projects-spring-ai",
+      "external_id": "338454384",
+      "canonical_url": "https://github.com/spring-projects/spring-ai/releases/tag/v1.1.8",
+      "title": "Spring AI 1.1.8",
+      "published_at": "2026-06-12T11:09:06Z",
+      "updated_at": "2026-06-12T11:09:06Z",
+      "fetched_at": "2026-11-30T09:50:59.192335+00:00",
+      "content_hash": "a06a6058cfd7aa17c6cb46e233aabada79d18ffa2019f91c092f9617a2f0a2b6",
+      "excerpt": "## :lady_beetle: Bug Fixes - Add missing values to `ZhiPuAiApi.ChatCompletionFinishReason` [#5532](https://github.com/spring-projects/spring-ai/pull/5532) ## :notebook_with_decorative_cover: Documentation - Add a rate-limit metadata section to anthropic-chat.adoc [#6175](https://github.com/spring-projects/spring-ai/pull/6175) ## :hammer: Dependency Upgrades - Upgrade Spring Boot to 3.5.15 [#6393](https://github.com/spring-projects/spring-ai/issues/6393) - Upgrade MCP SDK to 0.18.3 [#6362](https://github.com/spring-projects/spring-ai/issues/6362) ## :heart: Contributors Thank you to all the con",
+      "access_scope": "public",
+      "entity": "spring-projects/spring-ai",
+      "version": "v1.1.8"
+    },
+    "1114fcd70ca20d83d30303d18b3affdbb3279797ea7ad9a6a0eee4a11a4d684a": {
+      "id": "1114fcd70ca20d83d30303d18b3affdbb3279797ea7ad9a6a0eee4a11a4d684a",
+      "source_id": "spring-projects-spring-ai",
+      "external_id": "338453990",
+      "canonical_url": "https://github.com/spring-projects/spring-ai/releases/tag/v1.0.9",
+      "title": "Spring AI 1.0.9",
+      "published_at": "2026-06-12T11:08:38Z",
+      "updated_at": "2026-06-12T11:08:38Z",
+      "fetched_at": "2026-11-30T09:50:59.192335+00:00",
+      "content_hash": "d5f5e1e8d903348fde334dbbc13d23fa57fe5c18e5be0abe2b034d336cd198ba",
+      "excerpt": "## :star: New Features - Deprecate Pixtral models [#6148](https://github.com/spring-projects/spring-ai/issues/6148) ## :hammer: Dependency Upgrades - Upgrade Spring Boot to 3.5.15 [#6394](https://github.com/spring-projects/spring-ai/issues/6394) - Upgrade MCP SDK to 0.18.3 [#6361](https://github.com/spring-projects/spring-ai/issues/6361)",
+      "access_scope": "public",
+      "entity": "spring-projects/spring-ai",
+      "version": "v1.0.9"
+    },
+    "de4ef9f4c6dfa1aeb614eb5b6d6da05d80ff93d75e9432b4c62107ee65b6877a": {
+      "id": "de4ef9f4c6dfa1aeb614eb5b6d6da05d80ff93d75e9432b4c62107ee65b6877a",
+      "source_id": "vllm-project-vllm",
+      "external_id": "338844829",
+      "canonical_url": "https://github.com/vllm-project/vllm/releases/tag/v0.23.0",
+      "title": "v0.23.0",
+      "published_at": "2026-06-15T05:27:20Z",
+      "updated_at": "2026-06-15T05:27:20Z",
+      "fetched_at": "2026-12-14T15:38:08.430148+00:00",
+      "content_hash": "190206fc00bd7a1944f67bad1fd9b877ec46c7a2d2de691e0677d360279f6651",
+      "excerpt": "# vLLM v0.23.0 Release Notes Please note that Minimax M3 is not yet supported in this version. Please follow [vLLM recipe](https://recipes.vllm.ai/MiniMaxAI/MiniMax-M3) for usage guides for M3. ## Highlights This release features 408 commits from 200 contributors (63 new)! * **DeepSeek-V4 matures across backends**: Following its introduction in v0.22.0, DeepSeek-V4 received another large hardening and optimization pass. Its sparse MLA metadata is now decoupled from DeepSeek-V3.2 (#44699), it gained a TRTLLM-gen attention kernel (#43827), EPLB support for the Mega-MoE (#43339), selective prefix",
+      "access_scope": "public",
+      "entity": "vllm-project/vllm",
+      "version": "v0.23.0"
+    },
+    "2649586afc97c30529329ece6b20feb547db374bde014542e7c13998b9b3957f": {
+      "id": "2649586afc97c30529329ece6b20feb547db374bde014542e7c13998b9b3957f",
+      "source_id": "huggingface-trl",
+      "external_id": "338271666",
+      "canonical_url": "https://github.com/huggingface/trl/releases/tag/v1.6.0",
+      "title": "v1.6.0",
+      "published_at": "2026-06-11T22:00:15Z",
+      "updated_at": "2026-06-11T22:00:44Z",
+      "fetched_at": "2026-11-02T07:40:29.193617+00:00",
+      "content_hash": "3b27c937f0b60f8624e4a52f383924472422735350b31c9140647d62a50f74f8",
+      "excerpt": "## Features ### AsyncGRPO rollout worker now runs in a separate process `AsyncRolloutWorker` is no longer a thread — it's a spawned child process with its own GIL. The trainer's autograd engine no longer competes with `recursive_parse` / `accuracy_reward` for the GIL, which was causing 1-5s stalls in real Qwen3-30B-A3B @ 16k runs and ultimately NCCL watchdog timeouts on other ranks. Architectural changes: - `AsyncRolloutWorker` (parent) owns the child process + shared `mp.Queue` / `mp.Value` / `mp.Event`. - `_AsyncRolloutLoop` (child-only) handles tokenization, dataset iteration, reward funcs,",
+      "access_scope": "public",
+      "entity": "huggingface/trl",
+      "version": "v1.6.0"
     }
   }
 }
