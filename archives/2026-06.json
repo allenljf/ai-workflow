@@ -160,6 +160,36 @@
       ],
       "status": "unreviewed",
       "dedup_reason": "repo_version"
+    },
+    "9f7ffa4cd29e9daa737e4576a86b6ecf5743cd4e3549941f429de463355fd1c4": {
+      "id": "9f7ffa4cd29e9daa737e4576a86b6ecf5743cd4e3549941f429de463355fd1c4",
+      "entity": "obra/superpowers",
+      "version": "v6.0.3",
+      "item_revision_ids": [
+        "fd95ec6ae6a4904e40a65a4ab5299406b44419b9302a57d56733fd9687325a76"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "713d042eb3c7065009c79fe4198850abb105fd7cbd950fca976e9ef6ea6650d3": {
+      "id": "713d042eb3c7065009c79fe4198850abb105fd7cbd950fca976e9ef6ea6650d3",
+      "entity": "mattpocock/skills",
+      "version": "v1.0.1",
+      "item_revision_ids": [
+        "a72a217627933b31f4c4c7d87aec1ada8d930976bfd390270a329695ec137500"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "7673e24ae1a97887569462bc1acfdd1543e9f3115c13bec1cf328d0a51fcf1b1": {
+      "id": "7673e24ae1a97887569462bc1acfdd1543e9f3115c13bec1cf328d0a51fcf1b1",
+      "entity": "bmad-code-org/BMAD-METHOD",
+      "version": "v6.9.0",
+      "item_revision_ids": [
+        "4678a205500c3d3a270e6c22a396374b1937b6efeb05097da65faf2787cf850e"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
     }
   },
   "revisions": {
@@ -402,6 +432,51 @@
       "access_scope": "public",
       "entity": "huggingface/trl",
       "version": "v1.6.0"
+    },
+    "fd95ec6ae6a4904e40a65a4ab5299406b44419b9302a57d56733fd9687325a76": {
+      "id": "fd95ec6ae6a4904e40a65a4ab5299406b44419b9302a57d56733fd9687325a76",
+      "source_id": "obra-superpowers",
+      "external_id": "341676238",
+      "canonical_url": "https://github.com/obra/superpowers/releases/tag/v6.0.3",
+      "title": "v6.0.3",
+      "published_at": "2026-06-18T22:45:19Z",
+      "updated_at": "2026-06-18T22:45:19Z",
+      "fetched_at": "2026-12-21T07:14:48.421316+00:00",
+      "content_hash": "9353cd3b268cb536c0d1082d2542030744edfa950ac3c83787d688eaaac05fdd",
+      "excerpt": "### Subagent-Driven Development - **SDD scratch files moved out of `.git/`.** Claude Code treats `.git/` as a protected path and denies agent writes there, so an implementer subagent writing its report into `.git/sdd/` got blocked mid-run. Task briefs, implementer reports, review diffs, and the progress ledger now live in a self-ignoring `.superpowers/sdd/` directory in the working tree — kept out of `git status` and out of commits, and resolved per worktree by a shared `sdd-workspace` helper. One caveat: because the workspace is git-ignored working-tree scratch, `git clean -fdx` will delete t",
+      "access_scope": "public",
+      "entity": "obra/superpowers",
+      "version": "v6.0.3"
+    },
+    "a72a217627933b31f4c4c7d87aec1ada8d930976bfd390270a329695ec137500": {
+      "id": "a72a217627933b31f4c4c7d87aec1ada8d930976bfd390270a329695ec137500",
+      "source_id": "mattpocock-skills",
+      "external_id": "341069977",
+      "canonical_url": "https://github.com/mattpocock/skills/releases/tag/v1.0.1",
+      "title": "v1.0.1",
+      "published_at": "2026-06-17T22:07:52Z",
+      "updated_at": "2026-06-17T22:07:52Z",
+      "fetched_at": "2026-12-21T07:14:48.421316+00:00",
+      "content_hash": "2b84076b8affff6c83bfd19c3359bf6b47e6d5a4aed95e2cbed0fef0a6c2e2e7",
+      "excerpt": "### Patch Changes - [`d20ee26`](https://github.com/mattpocock/skills/commit/d20ee2684e2a9442698ac3c1e0f2c5b68c4cf296) Thanks [@mattpocock](https://github.com/mattpocock)! - Make the **`teach`** skill reuse-first. Lessons are now built from reusable **components** in `./assets/` — stylesheets, quiz widgets, simulators, diagram helpers. Reuse is the default: the agent reads `./assets/` before authoring a lesson, builds from what's there, and extracts anything new and reusable into a component rather than inlining it.",
+      "access_scope": "public",
+      "entity": "mattpocock/skills",
+      "version": "v1.0.1"
+    },
+    "4678a205500c3d3a270e6c22a396374b1937b6efeb05097da65faf2787cf850e": {
+      "id": "4678a205500c3d3a270e6c22a396374b1937b6efeb05097da65faf2787cf850e",
+      "source_id": "bmad-code-org-bmad-method",
+      "external_id": "342684529",
+      "canonical_url": "https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.9.0",
+      "title": "v6.9.0",
+      "published_at": "2026-06-22T05:15:30Z",
+      "updated_at": "2026-06-22T05:15:30Z",
+      "fetched_at": "2026-12-21T07:14:48.421316+00:00",
+      "content_hash": "fb6e139c6142a8a83c84b96f96293b5afe6fd040f5a96ccd5ff6b4c68010c820",
+      "excerpt": "### ✨ Headline **Reasoning skills get sharper and orchestration gets a memory.** **bmad-forge-idea** is a new core skill that takes a half-formed idea and pressure-tests it one Socratic question at a time — with an adversarial attack mode and optional persona rooms — until the idea hardens, proves out, or dies cheaply. **bmad-architecture** lands as a ground-up rewrite of the old multi-step create-architecture flow: a lean spine (`ARCHITECTURE-SPINE.md`) that is the source of truth, intent-based routing (Create/Update/Validate), a breadth-coverage rubric so no dimension is silently skipped, an",
+      "access_scope": "public",
+      "entity": "bmad-code-org/BMAD-METHOD",
+      "version": "v6.9.0"
     }
   }
 }
