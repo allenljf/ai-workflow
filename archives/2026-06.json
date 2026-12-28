@@ -190,6 +190,56 @@
       ],
       "status": "unreviewed",
       "dedup_reason": "repo_version"
+    },
+    "0e336297386f65998a90ddcb8015584879b1ac60063d3290dbcaa63ca40cee4d": {
+      "id": "0e336297386f65998a90ddcb8015584879b1ac60063d3290dbcaa63ca40cee4d",
+      "entity": "obra/superpowers",
+      "version": "v6.1.0",
+      "item_revision_ids": [
+        "e06cc9efa8936a43c852347f527ff31b8b51efd94ea0a480848194361dfce82f"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "2a11ba21df560061b0a9aeffc10494464477717dd0d389ae6b0d47537c8931f0": {
+      "id": "2a11ba21df560061b0a9aeffc10494464477717dd0d389ae6b0d47537c8931f0",
+      "entity": "Fission-AI/OpenSpec",
+      "version": "v1.5.0",
+      "item_revision_ids": [
+        "6915e351857391ba8f7c2088c8b20af9625d47a47d3eeaf4ba78394d69ef316a"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "65bd87cdb52b1a3557c73ae56dbb1523de83ad6fdab2cd8cbc6b42b522331429": {
+      "id": "65bd87cdb52b1a3557c73ae56dbb1523de83ad6fdab2cd8cbc6b42b522331429",
+      "entity": "langchain-ai/langgraph",
+      "version": "1.2.7",
+      "item_revision_ids": [
+        "24c443754dc40c6af5209404fcae4807c7eb22835fcbb1e13a4c5384bb34add1"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "da06c8d620980b0231ac57b3a30c752bb32367069671ca5983f6ae124cbb4c6a": {
+      "id": "da06c8d620980b0231ac57b3a30c752bb32367069671ca5983f6ae124cbb4c6a",
+      "entity": "vllm-project/vllm",
+      "version": "v0.24.0",
+      "item_revision_ids": [
+        "6edc436adcbc4573ec461ec6ea41e891e7d519e0838617d0036e2d35facc220a"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
+    },
+    "ed64cf69ebefb841b44d6608deb27d5c2c1430f22dd6ba6bec814166c680709c": {
+      "id": "ed64cf69ebefb841b44d6608deb27d5c2c1430f22dd6ba6bec814166c680709c",
+      "entity": "huggingface/trl",
+      "version": "v1.7.0",
+      "item_revision_ids": [
+        "4d15f9021b2035179da100b055c4d4bc44be4cab8f624860aff707c97ef18cbb"
+      ],
+      "status": "unreviewed",
+      "dedup_reason": "repo_version"
     }
   },
   "revisions": {
@@ -477,6 +527,81 @@
       "access_scope": "public",
       "entity": "bmad-code-org/BMAD-METHOD",
       "version": "v6.9.0"
+    },
+    "e06cc9efa8936a43c852347f527ff31b8b51efd94ea0a480848194361dfce82f": {
+      "id": "e06cc9efa8936a43c852347f527ff31b8b51efd94ea0a480848194361dfce82f",
+      "source_id": "obra-superpowers",
+      "external_id": "347033097",
+      "canonical_url": "https://github.com/obra/superpowers/releases/tag/v6.1.0",
+      "title": "v6.1.0",
+      "published_at": "2026-06-30T18:42:18Z",
+      "updated_at": "2026-06-30T18:42:18Z",
+      "fetched_at": "2026-12-28T08:04:54.559003+00:00",
+      "content_hash": "3af6d7a71907f57b6a91ad46e11dd2f7a1f2e15a85bf40c355e57704fa6ec556",
+      "excerpt": "### Lower Per-Session Token Cost The `using-superpowers` bootstrap is injected into every session, so its size is paid for constantly. This release trims it and the per-harness references it points to, without dropping behavior-shaping content. - **Compressed the `using-superpowers` bootstrap.** Replaced the graphviz skill-flow diagram with the prose it encoded, folded the standalone Instruction-Priority section into User Instructions, dropped the per-platform \"How to Access Skills\" walkthrough, and trimmed the Platform Adaptation pointer to the harnesses that still ship a reference file. The ",
+      "access_scope": "public",
+      "entity": "obra/superpowers",
+      "version": "v6.1.0"
+    },
+    "6915e351857391ba8f7c2088c8b20af9625d47a47d3eeaf4ba78394d69ef316a": {
+      "id": "6915e351857391ba8f7c2088c8b20af9625d47a47d3eeaf4ba78394d69ef316a",
+      "source_id": "fission-ai-openspec",
+      "external_id": "345910436",
+      "canonical_url": "https://github.com/Fission-AI/OpenSpec/releases/tag/v1.5.0",
+      "title": "v1.5.0 - Stores Beta",
+      "published_at": "2026-06-28T13:08:03Z",
+      "updated_at": "2026-06-28T13:15:08Z",
+      "fetched_at": "2026-11-09T07:57:44.113345+00:00",
+      "content_hash": "d311fab4e19f88afc98b707f6376df1669e20fbba2e408b3427850360a85af98",
+      "excerpt": "## What's New in v1.5.0 Stores arrives in very early beta — a simpler model for organizing specs and changes — alongside a couple of generation and config fixes. ### New - **Stores (very early beta)** - A simpler way to organize specs and changes, replacing the workspace and initiative model. Still rough — expect breaking changes while it stabilizes. ### Fixed - **Config parsing** - Configuration values wrapped in JSON containers are now parsed correctly. - **YAML frontmatter** - Carriage returns in generated command descriptions are now escaped instead of written literally, which could silent",
+      "access_scope": "public",
+      "entity": "Fission-AI/OpenSpec",
+      "version": "v1.5.0"
+    },
+    "24c443754dc40c6af5209404fcae4807c7eb22835fcbb1e13a4c5384bb34add1": {
+      "id": "24c443754dc40c6af5209404fcae4807c7eb22835fcbb1e13a4c5384bb34add1",
+      "source_id": "langchain-ai-langgraph",
+      "external_id": "346573379",
+      "canonical_url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.7",
+      "title": "langgraph==1.2.7",
+      "published_at": "2026-06-30T01:24:26Z",
+      "updated_at": "2026-06-30T01:24:26Z",
+      "fetched_at": "2026-10-09T05:45:25.579334+00:00",
+      "content_hash": "ab15124c7bff8600c763d98802028201552e5599151d58cd17bcf2415cb51b39",
+      "excerpt": "Changes since 1.2.6 * release(langgraph): 1.2.7 (#8223) * fix(langgraph): snapshot `DeltaChannel` overwrite supersteps (#8125) * fix(langgraph): Make `Overwrite` survive JSON roundtrips (#8127) * chore(deps): bump redis in /libs/langgraph (#7976) * chore(deps): bump langsmith from 0.8.0 to 0.8.18 in /libs/langgraph (#8176) * chore(deps): bump jupyterlab from 4.5.7 to 4.5.9 in /libs/langgraph (#8164) * fix(langgraph): emit valid UUIDs for exit-mode delta task_ids for langgraph-api (#8165) * chore(deps): bump bleach from 6.3.0 to 6.4.0 in /libs/langgraph (#8107) * chore(deps): bump cryptography ",
+      "access_scope": "public",
+      "entity": "langchain-ai/langgraph",
+      "version": "1.2.7"
+    },
+    "6edc436adcbc4573ec461ec6ea41e891e7d519e0838617d0036e2d35facc220a": {
+      "id": "6edc436adcbc4573ec461ec6ea41e891e7d519e0838617d0036e2d35facc220a",
+      "source_id": "vllm-project-vllm",
+      "external_id": "346469299",
+      "canonical_url": "https://github.com/vllm-project/vllm/releases/tag/v0.24.0",
+      "title": "v0.24.0",
+      "published_at": "2026-06-29T19:41:59Z",
+      "updated_at": "2026-06-30T01:19:02Z",
+      "fetched_at": "2026-12-28T08:04:54.559003+00:00",
+      "content_hash": "fc14a2ee0bb4e31ba054d6c3b77834cfe2a6a0b8707efcebe12f13f1573128f8",
+      "excerpt": "# vLLM v0.24.0 Release Notes ## Highlights This release features 571 commits from 256 contributors (77 new)! * **MiniMax-M3**: Added support for the new **MiniMax-M3** model (#45381), with a fast follow-on of BF16/FP8 indexer via MSA (#45892), MXFP4 support (#45896), FP8 sparse GQA (#45744), and extensive AMD/ROCm tuning — mxfp8 MoE/linear on gfx950 (#45725), fp8_per_channel for bf16 weights on MI300X (#45854), FP8 KV-cache fix (#45720), and packed-modules mapping (#45794). A MiniMax-M2 perf regression was also fixed (#45935). * **DeepSeek-V4 keeps maturing**: Following its debut, DeepSeek-V4 ",
+      "access_scope": "public",
+      "entity": "vllm-project/vllm",
+      "version": "v0.24.0"
+    },
+    "4d15f9021b2035179da100b055c4d4bc44be4cab8f624860aff707c97ef18cbb": {
+      "id": "4d15f9021b2035179da100b055c4d4bc44be4cab8f624860aff707c97ef18cbb",
+      "source_id": "huggingface-trl",
+      "external_id": "345027287",
+      "canonical_url": "https://github.com/huggingface/trl/releases/tag/v1.7.0",
+      "title": "v1.7.0",
+      "published_at": "2026-06-25T22:52:18Z",
+      "updated_at": "2026-06-25T22:52:18Z",
+      "fetched_at": "2026-11-23T09:01:59.491760+00:00",
+      "content_hash": "3aa04f8df55eef1c60fd26cd0d91b6b5fbda3c267966dc142b1f377e9e7e5518",
+      "excerpt": "## Features ### SFT default `loss_type` is now `\"chunked_nll\"` The flip announced in v1.6 has landed. Setting `loss_type` is optional, and the default now resolves to `\"chunked_nll\"` — giving every `SFTTrainer` run **~30% less peak VRAM on average (up to ~50% on large-vocab models)** with wall-clock time neutral or slightly faster. No action needed. The auto-resolve falls back to `\"nll\"` when `use_liger_kernel=True` (the two paths are incompatible). If you want the old behavior — e.g. for custom heads — pin it explicitly: ```python SFTConfig(loss_type=\"nll\") ``` by @qgallouedec in https://gith",
+      "access_scope": "public",
+      "entity": "huggingface/trl",
+      "version": "v1.7.0"
     }
   }
 }
